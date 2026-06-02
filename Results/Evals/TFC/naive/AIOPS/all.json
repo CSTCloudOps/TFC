@@ -1,0 +1,408 @@
+{
+    "431a8542-c468-3988-a508-3afd06a218da": {
+        "best f1 under pa": {
+            "f1": 0.9881734559789745,
+            "precision": 0.9766233766233766,
+            "recall": 1.0,
+            "threshold": 0.002553607802838087
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9030023094688217,
+            "precision": 0.8518518518518519,
+            "recall": 0.9606879606879607,
+            "threshold": 0.0035101172979921103
+        }
+    },
+    "55f8b8b8-b659-38df-b3df-e4a5a8a54bc9": {
+        "best f1 under pa": {
+            "f1": 0.9868106440416501,
+            "precision": 0.985518410106301,
+            "recall": 0.9881062712388013,
+            "threshold": 0.0024786312133073807
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9132653061224484,
+            "precision": 0.9132653061224489,
+            "recall": 0.9132653061224489,
+            "threshold": 0.0041137817315757275
+        }
+    },
+    "ba5f3328-9f3f-3ff5-a683-84437d16d554": {
+        "best f1 under pa": {
+            "f1": 0.9885249321927806,
+            "precision": 0.9942641298265249,
+            "recall": 0.982851611118794,
+            "threshold": 0.0028566974215209484
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9172259507829972,
+            "precision": 0.9534883720930233,
+            "recall": 0.8836206896551724,
+            "threshold": 0.004735798574984074
+        }
+    },
+    "9c639a46-34c8-39bc-aaf0-9144b37adfc8": {
+        "best f1 under pa": {
+            "f1": 0.8844221105527632,
+            "precision": 0.9369369369369369,
+            "recall": 0.8374816983894583,
+            "threshold": 0.0004231903003528714
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6336088154269967,
+            "precision": 0.5989583333333334,
+            "recall": 0.672514619883041,
+            "threshold": 0.0004231903003528714
+        }
+    },
+    "ffb82d38-5f00-37db-abc0-5d2e4e4cb6aa": {
+        "best f1 under pa": {
+            "f1": 0.9951506245407784,
+            "precision": 0.9903480549868383,
+            "recall": 1.0,
+            "threshold": 0.0005124193849042058
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8549618320610681,
+            "precision": 0.8115942028985508,
+            "recall": 0.9032258064516129,
+            "threshold": 0.0006587511161342263
+        }
+    },
+    "e0747cad-8dc8-38a9-a9ab-855b61f5551d": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10151015967130661
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10151015967130661
+        }
+    },
+    "da10a69f-d836-3baa-ad40-3e548ecf1fbd": {
+        "best f1 under pa": {
+            "f1": 0.9026128266033249,
+            "precision": 0.8988280830018278,
+            "recall": 0.9064295782283421,
+            "threshold": 0.004943277686834335
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6685878962536017,
+            "precision": 0.8405797101449275,
+            "recall": 0.5550239234449761,
+            "threshold": 0.03590576723217964
+        }
+    },
+    "6d1114ae-be04-3c46-b5aa-be1a003a57cd": {
+        "best f1 under pa": {
+            "f1": 0.8292422625400208,
+            "precision": 0.9151943462897526,
+            "recall": 0.7580487804878049,
+            "threshold": 0.0033750610891729593
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8571428571428564,
+            "precision": 0.8120300751879699,
+            "recall": 0.907563025210084,
+            "threshold": 0.004771065898239613
+        }
+    },
+    "6efa3a07-4544-34a0-b921-a155bd1a05e8": {
+        "best f1 under pa": {
+            "f1": 0.857842736996815,
+            "precision": 0.8275047258979206,
+            "recall": 0.8904899135446686,
+            "threshold": 0.0031231483444571495
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.3865814696485618,
+            "precision": 0.3980263157894737,
+            "recall": 0.37577639751552794,
+            "threshold": 0.012220469303429127
+        }
+    },
+    "8723f0fb-eaef-32e6-b372-6034c9c04b80": {
+        "best f1 under pa": {
+            "f1": 0.9357630979498855,
+            "precision": 0.9562383612662942,
+            "recall": 0.9161462979482605,
+            "threshold": 0.002862724708393216
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8167938931297705,
+            "precision": 0.8629032258064516,
+            "recall": 0.7753623188405797,
+            "threshold": 0.004106597974896431
+        }
+    },
+    "7103fa0f-cac4-314f-addc-866190247439": {
+        "best f1 under pa": {
+            "f1": 0.844192634560906,
+            "precision": 0.8010752688172043,
+            "recall": 0.8922155688622755,
+            "threshold": 0.0018130977405235171
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6557377049180323,
+            "precision": 1.0,
+            "recall": 0.4878048780487805,
+            "threshold": 0.109174944460392
+        }
+    },
+    "f0932edd-6400-3e63-9559-0a9860a1baa9": {
+        "best f1 under pa": {
+            "f1": 0.9538505912892986,
+            "precision": 0.9752285461515777,
+            "recall": 0.9333897826700537,
+            "threshold": 0.0002921982668340206
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8257575757575751,
+            "precision": 0.9159663865546218,
+            "recall": 0.7517241379310344,
+            "threshold": 0.0005559439887292683
+        }
+    },
+    "43115f2a-baeb-3b01-96f7-4ea14188343c": {
+        "best f1 under pa": {
+            "f1": 0.920084566596194,
+            "precision": 0.9291204099060631,
+            "recall": 0.9112227805695142,
+            "threshold": 0.0005287903477437794
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6938775510204076,
+            "precision": 0.918918918918919,
+            "recall": 0.5573770491803278,
+            "threshold": 0.0015665399841964245
+        }
+    },
+    "a8c06b47-cc41-3738-9110-12df0ee4c721": {
+        "best f1 under pa": {
+            "f1": 0.9203539823008844,
+            "precision": 0.975,
+            "recall": 0.8715083798882681,
+            "threshold": 0.024903422221541405
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8717948717948713,
+            "precision": 0.9444444444444444,
+            "recall": 0.8095238095238095,
+            "threshold": 0.04181303083896637
+        }
+    },
+    "4d2af31a-9916-3d9f-8a8e-8a268a48c095": {
+        "best f1 under pa": {
+            "f1": 0.9957339232106172,
+            "precision": 0.9915040906230334,
+            "recall": 1.0,
+            "threshold": 0.0013207427691668272
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8970588235294112,
+            "precision": 0.8356164383561644,
+            "recall": 0.9682539682539683,
+            "threshold": 0.0016301545547321439
+        }
+    },
+    "847e8ecc-f8d2-3a93-9107-f367a0aab37d": {
+        "best f1 under pa": {
+            "f1": 0.9834710743801648,
+            "precision": 0.967479674796748,
+            "recall": 1.0,
+            "threshold": 0.0021433362271636724
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.928571428571428,
+            "precision": 0.9154929577464789,
+            "recall": 0.9420289855072463,
+            "threshold": 0.0032604301813989878
+        }
+    },
+    "a07ac296-de40-3a7c-8df3-91f642cc14d0": {
+        "best f1 under pa": {
+            "f1": 0.8390804597701144,
+            "precision": 0.8358778625954199,
+            "recall": 0.8423076923076923,
+            "threshold": 0.0005080719129182398
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7730496453900704,
+            "precision": 0.923728813559322,
+            "recall": 0.6646341463414634,
+            "threshold": 0.00144746876321733
+        }
+    },
+    "54350a12-7a9d-3ca8-b81f-f886b9d156fd": {
+        "best f1 under pa": {
+            "f1": 0.9009584664536735,
+            "precision": 0.8197674418604651,
+            "recall": 1.0,
+            "threshold": 0.04242461919784546
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5833333333333328,
+            "precision": 0.7777777777777777,
+            "recall": 0.4666666666666666,
+            "threshold": 0.34834399819374084
+        }
+    },
+    "57051487-3a40-3828-9084-a12f7f23ee38": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18333038687705994
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.18333038687705994
+        }
+    },
+    "1c6d7a26-1f1a-3321-bb4d-7a9d969ec8f0": {
+        "best f1 under pa": {
+            "f1": 0.9433962264150938,
+            "precision": 0.9582863585118376,
+            "recall": 0.9289617486338798,
+            "threshold": 0.004900132305920124
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8764044943820218,
+            "precision": 0.8478260869565217,
+            "recall": 0.9069767441860465,
+            "threshold": 0.0067232646979391575
+        }
+    },
+    "adb2fde9-8589-3f5b-a410-5fe14386c7af": {
+        "best f1 under pa": {
+            "f1": 0.8803728638011388,
+            "precision": 0.9736540664375716,
+            "recall": 0.8034026465028355,
+            "threshold": 0.0036796361673623323
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9170984455958544,
+            "precision": 0.9123711340206185,
+            "recall": 0.921875,
+            "threshold": 0.005070706829428673
+        }
+    },
+    "c69a50cf-ee03-3bd7-831e-407d36c7ee91": {
+        "best f1 under pa": {
+            "f1": 0.9467815509376578,
+            "precision": 0.9589322381930184,
+            "recall": 0.934934934934935,
+            "threshold": 0.004971303045749664
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9144981412639399,
+            "precision": 0.9318181818181818,
+            "recall": 0.8978102189781022,
+            "threshold": 0.008324713446199894
+        }
+    },
+    "6a757df4-95e5-3357-8406-165e2bd49360": {
+        "best f1 under pa": {
+            "f1": 0.947902571041948,
+            "precision": 0.9719042663891779,
+            "recall": 0.9250577748431825,
+            "threshold": 0.0034850365482270718
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5373134328358204,
+            "precision": 0.782608695652174,
+            "recall": 0.4090909090909091,
+            "threshold": 0.02656487748026848
+        }
+    },
+    "42d6616d-c9c5-370a-a8ba-17ead74f3114": {
+        "best f1 under pa": {
+            "f1": 0.9328390754470121,
+            "precision": 0.901010951979781,
+            "recall": 0.966998191681736,
+            "threshold": 0.0025547947734594345
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9122807017543854,
+            "precision": 0.9558823529411765,
+            "recall": 0.87248322147651,
+            "threshold": 0.009948703460395336
+        }
+    },
+    "0efb375b-b902-3661-ab23-9a0bb799f4e3": {
+        "best f1 under pa": {
+            "f1": 0.9758454106280189,
+            "precision": 0.9528301886792453,
+            "recall": 1.0,
+            "threshold": 0.011226014234125614
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8799999999999993,
+            "precision": 0.9166666666666665,
+            "recall": 0.846153846153846,
+            "threshold": 0.018491575494408607
+        }
+    },
+    "05f10d3a-239c-3bef-9bdc-a2feeb0037aa": {
+        "best f1 under pa": {
+            "f1": 0.986574606827771,
+            "precision": 0.98544061302682,
+            "recall": 0.9877112135176651,
+            "threshold": 0.004755286034196615
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9442622950819666,
+            "precision": 0.9473684210526315,
+            "recall": 0.9411764705882353,
+            "threshold": 0.00648634135723114
+        }
+    },
+    "c02607e8-7399-3dde-9d28-8a8da5e5d251": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.017299266532063484
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.017299266532063484
+        }
+    },
+    "ab216663-dcc2-3a24-b1ee-2c3e550e06c9": {
+        "best f1 under pa": {
+            "f1": 0.9512485136741968,
+            "precision": 0.9685230024213075,
+            "recall": 0.9345794392523364,
+            "threshold": 0.0031507902313023806
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7931034482758615,
+            "precision": 0.8846153846153846,
+            "recall": 0.71875,
+            "threshold": 0.006808027159422636
+        }
+    },
+    "301c70d8-1630-35ac-8f96-bc1b6f4359ea": {
+        "best f1 under pa": {
+            "f1": 0.985115020297699,
+            "precision": 0.9706666666666667,
+            "recall": 1.0,
+            "threshold": 0.03456876054406166
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9275362318840574,
+            "precision": 0.8888888888888888,
+            "recall": 0.9696969696969697,
+            "threshold": 0.038365062326192856
+        }
+    }
+}

@@ -1,0 +1,4930 @@
+{
+    "synthetic_83": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.631161689758301
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.631161689758301
+        }
+    },
+    "A4Benchmark-TS35": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08958569914102554
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08958569914102554
+        }
+    },
+    "A3Benchmark-TS5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 3.0531489849090576
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.0531489849090576
+        }
+    },
+    "A4Benchmark-TS41": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05278627946972847
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05278627946972847
+        }
+    },
+    "synthetic_24": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.22500289976596832
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.22500289976596832
+        }
+    },
+    "synthetic_78": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.8114194273948669
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.8114194273948669
+        }
+    },
+    "A4Benchmark-TS84": {
+        "best f1 under pa": {
+            "f1": 0.7999999999999994,
+            "precision": 0.6666666666666666,
+            "recall": 0.9999999999999999,
+            "threshold": 0.0048973034135997295
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.666666666666666,
+            "precision": 0.9999999999999996,
+            "recall": 0.4999999999999999,
+            "threshold": 0.3483316898345947
+        }
+    },
+    "A4Benchmark-TS8": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08286195993423462
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.08286195993423462
+        }
+    },
+    "A4Benchmark-TS99": {
+        "best f1 under pa": {
+            "f1": 0.9259259259259254,
+            "precision": 0.8620689655172413,
+            "recall": 1.0,
+            "threshold": 0.8271557092666626
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8181818181818175,
+            "precision": 0.6923076923076922,
+            "recall": 0.9999999999999998,
+            "threshold": 0.8271557092666626
+        }
+    },
+    "A4Benchmark-TS96": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.7653085589408875
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.7653085589408875
+        }
+    },
+    "A4Benchmark-TS19": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.09208561480045319
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.09208561480045319
+        }
+    },
+    "A3Benchmark-TS32": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.16977053880691528
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.16977053880691528
+        }
+    },
+    "A3Benchmark-TS62": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15951916575431824
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.15951916575431824
+        }
+    },
+    "synthetic_11": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.665144443511963
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.665144443511963
+        }
+    },
+    "A4Benchmark-TS14": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3279271423816681
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3279271423816681
+        }
+    },
+    "A3Benchmark-TS19": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1512153148651123
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1512153148651123
+        }
+    },
+    "synthetic_8": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 2.749927043914795
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.749927043914795
+        }
+    },
+    "A4Benchmark-TS69": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3463485538959503
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.3463485538959503
+        }
+    },
+    "A4Benchmark-TS38": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3724643290042877
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3724643290042877
+        }
+    },
+    "A3Benchmark-TS40": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18243207037448883
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.18243207037448883
+        }
+    },
+    "A4Benchmark-TS42": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.386770248413086
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.386770248413086
+        }
+    },
+    "synthetic_28": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.081692695617676
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.081692695617676
+        }
+    },
+    "A4Benchmark-TS55": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1939578354358673
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.1939578354358673
+        }
+    },
+    "synthetic_68": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.7864227294921875
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.7864227294921875
+        }
+    },
+    "A3Benchmark-TS51": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21561172604560852
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21561172604560852
+        }
+    },
+    "real_13": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.16275756061077118
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16275756061077118
+        }
+    },
+    "synthetic_48": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.000868797302246
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.000868797302246
+        }
+    },
+    "A3Benchmark-TS24": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2515045702457428
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2515045702457428
+        }
+    },
+    "A4Benchmark-TS91": {
+        "best f1 under pa": {
+            "f1": 0.9523809523809518,
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "threshold": 0.16971173882484436
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.9999999999999998,
+            "recall": 0.7999999999999998,
+            "threshold": 0.2906685769557953
+        }
+    },
+    "A4Benchmark-TS78": {
+        "best f1 under pa": {
+            "f1": 0.7272727272727267,
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "threshold": 0.6175345182418823
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7272727272727267,
+            "precision": 0.9999999999999998,
+            "recall": 0.5714285714285714,
+            "threshold": 0.6175345182418823
+        }
+    },
+    "A3Benchmark-TS11": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13384291529655457
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.13384291529655457
+        }
+    },
+    "synthetic_94": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 3.485862970352173
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.485862970352173
+        }
+    },
+    "A4Benchmark-TS31": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.0031270936597138643
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0031270936597138643
+        }
+    },
+    "synthetic_51": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.837696552276611
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.837696552276611
+        }
+    },
+    "A3Benchmark-TS50": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15541061758995056
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.15541061758995056
+        }
+    },
+    "A4Benchmark-TS81": {
+        "best f1 under pa": {
+            "f1": 0.9836065573770486,
+            "precision": 0.967741935483871,
+            "recall": 1.0,
+            "threshold": 0.07422937452793121
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9523809523809517,
+            "precision": 0.909090909090909,
+            "recall": 0.9999999999999998,
+            "threshold": 0.07422937452793121
+        }
+    },
+    "A4Benchmark-TS73": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.23192262649536133
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.23192262649536133
+        }
+    },
+    "real_38": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1270991414785385
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1270991414785385
+        }
+    },
+    "synthetic_25": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.291847229003906
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.291847229003906
+        }
+    },
+    "synthetic_74": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.622675895690918
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.622675895690918
+        }
+    },
+    "A3Benchmark-TS59": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12986192107200623
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.12986192107200623
+        }
+    },
+    "synthetic_14": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 7.509124755859375
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.509124755859375
+        }
+    },
+    "synthetic_45": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.8338637351989746
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.8338637351989746
+        }
+    },
+    "A4Benchmark-TS97": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.04119083285331726
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.04119083285331726
+        }
+    },
+    "A4Benchmark-TS86": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1966521143913269
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1966521143913269
+        }
+    },
+    "synthetic_26": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.6198450922966003
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.6198450922966003
+        }
+    },
+    "synthetic_22": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.7000312209129333
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.7000312209129333
+        }
+    },
+    "synthetic_18": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 5.782513618469238
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 5.782513618469238
+        }
+    },
+    "A3Benchmark-TS79": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.282062828540802
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.282062828540802
+        }
+    },
+    "real_11": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.516394138336182
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 7.516394138336182
+        }
+    },
+    "A3Benchmark-TS7": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18514099717140198
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.18514099717140198
+        }
+    },
+    "A4Benchmark-TS63": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.24247808754444122
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.24247808754444122
+        }
+    },
+    "A3Benchmark-TS31": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22138002514839172
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.22138002514839172
+        }
+    },
+    "A4Benchmark-TS56": {
+        "best f1 under pa": {
+            "f1": 0.9894736842105258,
+            "precision": 0.9791666666666666,
+            "recall": 1.0,
+            "threshold": 0.042722612619400024
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9696969696969692,
+            "precision": 0.9411764705882353,
+            "recall": 1.0,
+            "threshold": 0.042722612619400024
+        }
+    },
+    "synthetic_93": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.669042587280273
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.669042587280273
+        }
+    },
+    "A4Benchmark-TS44": {
+        "best f1 under pa": {
+            "f1": 0.9917355371900821,
+            "precision": 0.9836065573770492,
+            "recall": 1.0,
+            "threshold": 0.04157203063368797
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9756097560975604,
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "threshold": 0.04157203063368797
+        }
+    },
+    "A4Benchmark-TS45": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3069833815097809
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3069833815097809
+        }
+    },
+    "real_42": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.523672580718994
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 7.523672580718994
+        }
+    },
+    "real_39": {
+        "best f1 under pa": {
+            "f1": 0.7272727272727267,
+            "precision": 0.5714285714285714,
+            "recall": 0.9999999999999999,
+            "threshold": 0.004635911900550127
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.4705882352941172,
+            "precision": 0.30769230769230765,
+            "recall": 0.9999999999999998,
+            "threshold": 0.004635911900550127
+        }
+    },
+    "real_58": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.823629856109619
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 7.823629856109619
+        }
+    },
+    "real_4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.3824172019958496
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.3824172019958496
+        }
+    },
+    "A3Benchmark-TS88": {
+        "best f1 under pa": {
+            "f1": 0.986666666666666,
+            "precision": 0.9736842105263158,
+            "recall": 1.0,
+            "threshold": 0.14823801815509796
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9629629629629624,
+            "precision": 0.9285714285714285,
+            "recall": 0.9999999999999999,
+            "threshold": 0.14823801815509796
+        }
+    },
+    "A4Benchmark-TS26": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1358325481414795
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1358325481414795
+        }
+    },
+    "synthetic_13": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.279416084289551
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.279416084289551
+        }
+    },
+    "real_16": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.604511260986328
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.604511260986328
+        }
+    },
+    "real_21": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 5.8027753829956055
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 5.8027753829956055
+        }
+    },
+    "synthetic_96": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.5877152681350708
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.5877152681350708
+        }
+    },
+    "real_41": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.2218293696641922
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2218293696641922
+        }
+    },
+    "A4Benchmark-TS33": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5579578280448914
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.5579578280448914
+        }
+    },
+    "synthetic_65": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 7.861046314239502
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.861046314239502
+        }
+    },
+    "A4Benchmark-TS67": {
+        "best f1 under pa": {
+            "f1": 0.986666666666666,
+            "precision": 0.9736842105263158,
+            "recall": 1.0,
+            "threshold": 0.06623882800340652
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9629629629629624,
+            "precision": 0.9285714285714285,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06623882800340652
+        }
+    },
+    "A3Benchmark-TS70": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18412412703037262
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.18412412703037262
+        }
+    },
+    "A4Benchmark-TS74": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.11858206242322922
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.11858206242322922
+        }
+    },
+    "A4Benchmark-TS29": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1773514598608017
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1773514598608017
+        }
+    },
+    "A3Benchmark-TS96": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3786488175392151
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3786488175392151
+        }
+    },
+    "A3Benchmark-TS97": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.16241009533405304
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16241009533405304
+        }
+    },
+    "A4Benchmark-TS71": {
+        "best f1 under pa": {
+            "f1": 0.8571428571428567,
+            "precision": 1.0,
+            "recall": 0.75,
+            "threshold": 0.7685728669166565
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8571428571428564,
+            "precision": 0.9999999999999999,
+            "recall": 0.7499999999999999,
+            "threshold": 0.7685728669166565
+        }
+    },
+    "A4Benchmark-TS4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.3343513011932373
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.3343513011932373
+        }
+    },
+    "A4Benchmark-TS6": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.07655593007802963
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.07655593007802963
+        }
+    },
+    "A3Benchmark-TS9": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21222107112407684
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.21222107112407684
+        }
+    },
+    "A3Benchmark-TS90": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.19811932742595673
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.19811932742595673
+        }
+    },
+    "A3Benchmark-TS71": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.16280712187290192
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.16280712187290192
+        }
+    },
+    "A4Benchmark-TS92": {
+        "best f1 under pa": {
+            "f1": 0.9885057471264362,
+            "precision": 0.9772727272727273,
+            "recall": 1.0,
+            "threshold": 0.16154998540878296
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9677419354838703,
+            "precision": 0.9375,
+            "recall": 0.9999999999999999,
+            "threshold": 0.16154998540878296
+        }
+    },
+    "real_61": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 6.289903163909912
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 6.289903163909912
+        }
+    },
+    "real_25": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.619307041168213
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 7.619307041168213
+        }
+    },
+    "synthetic_95": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.303730487823486
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.303730487823486
+        }
+    },
+    "real_17": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 2.5094356536865234
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.5094356536865234
+        }
+    },
+    "real_33": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.043555736541748
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.043555736541748
+        }
+    },
+    "A3Benchmark-TS91": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.19298069179058075
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.19298069179058075
+        }
+    },
+    "A3Benchmark-TS42": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.16608430445194244
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16608430445194244
+        }
+    },
+    "A3Benchmark-TS99": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22212852537631989
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22212852537631989
+        }
+    },
+    "A4Benchmark-TS88": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.045194193720817566
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.045194193720817566
+        }
+    },
+    "A3Benchmark-TS46": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.15443776547908783
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.15443776547908783
+        }
+    },
+    "A3Benchmark-TS16": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13345959782600403
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.13345959782600403
+        }
+    },
+    "synthetic_61": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 7.942663192749023
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.942663192749023
+        }
+    },
+    "synthetic_29": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 2.6627089977264404
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.6627089977264404
+        }
+    },
+    "synthetic_9": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.820906162261963
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.820906162261963
+        }
+    },
+    "synthetic_55": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.043265342712402
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.043265342712402
+        }
+    },
+    "A3Benchmark-TS68": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14359039068222046
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.14359039068222046
+        }
+    },
+    "synthetic_20": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 4.723381042480469
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 4.723381042480469
+        }
+    },
+    "synthetic_86": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.826872825622559
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.826872825622559
+        }
+    },
+    "real_7": {
+        "best f1 under pa": {
+            "f1": 0.989690721649484,
+            "precision": 0.9795918367346939,
+            "recall": 1.0,
+            "threshold": 0.017970427870750427
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9090909090909084,
+            "precision": 0.8333333333333333,
+            "recall": 0.9999999999999998,
+            "threshold": 0.017970427870750427
+        }
+    },
+    "real_31": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 6.009274482727051
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.009274482727051
+        }
+    },
+    "A3Benchmark-TS76": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.19432339072227478
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.19432339072227478
+        }
+    },
+    "A4Benchmark-TS37": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.6637403964996338
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.6637403964996338
+        }
+    },
+    "real_2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 6.783039093017578
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.783039093017578
+        }
+    },
+    "real_62": {
+        "best f1 under pa": {
+            "f1": 0.9473684210526309,
+            "precision": 0.8999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.04590657353401184
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.04590657353401184
+        }
+    },
+    "A4Benchmark-TS24": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.023073354735970497
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.023073354735970497
+        }
+    },
+    "synthetic_21": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.724542617797852
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.724542617797852
+        }
+    },
+    "A4Benchmark-TS51": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.2360461801290512
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.2360461801290512
+        }
+    },
+    "synthetic_33": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.8048200011253357
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.8048200011253357
+        }
+    },
+    "A3Benchmark-TS20": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1835140436887741
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1835140436887741
+        }
+    },
+    "A4Benchmark-TS17": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06066279858350754
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06066279858350754
+        }
+    },
+    "synthetic_39": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.5448808670043945
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.5448808670043945
+        }
+    },
+    "synthetic_10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.5938811302185059
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 1.5938811302185059
+        }
+    },
+    "synthetic_42": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.718716144561768
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.718716144561768
+        }
+    },
+    "real_51": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.32204803824424744
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.32204803824424744
+        }
+    },
+    "synthetic_32": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.178053855895996
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.178053855895996
+        }
+    },
+    "A4Benchmark-TS46": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21586908400058746
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.21586908400058746
+        }
+    },
+    "A4Benchmark-TS48": {
+        "best f1 under pa": {
+            "f1": 0.7999999999999995,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "threshold": 0.007425069808959961
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6399999999999993,
+            "precision": 0.5333333333333332,
+            "recall": 0.7999999999999998,
+            "threshold": 0.01109648309648037
+        }
+    },
+    "real_28": {
+        "best f1 under pa": {
+            "f1": 0.989690721649484,
+            "precision": 0.9795918367346939,
+            "recall": 1.0,
+            "threshold": 0.054848913103342056
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.054848913103342056
+        }
+    },
+    "A4Benchmark-TS54": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3442220091819763
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.3442220091819763
+        }
+    },
+    "synthetic_59": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 5.902890205383301
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 5.902890205383301
+        }
+    },
+    "A3Benchmark-TS57": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1226392313838005
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.1226392313838005
+        }
+    },
+    "A3Benchmark-TS12": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12229664623737335
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12229664623737335
+        }
+    },
+    "A4Benchmark-TS9": {
+        "best f1 under pa": {
+            "f1": 0.24999999999999972,
+            "precision": 0.14285714285714285,
+            "recall": 0.9999999999999999,
+            "threshold": 0.44583263993263245
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0999999999999999,
+            "precision": 0.05263157894736842,
+            "recall": 0.9999999999999996,
+            "threshold": 0.44583263993263245
+        }
+    },
+    "A3Benchmark-TS8": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2673875689506531
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.2673875689506531
+        }
+    },
+    "A4Benchmark-TS79": {
+        "best f1 under pa": {
+            "f1": 0.8571428571428564,
+            "precision": 0.7499999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.009012546390295029
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.666666666666666,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999996,
+            "threshold": 0.009012546390295029
+        }
+    },
+    "real_56": {
+        "best f1 under pa": {
+            "f1": 0.8124999999999994,
+            "precision": 0.9999999999999999,
+            "recall": 0.6842105263157895,
+            "threshold": 0.23547224700450897
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.9999999999999998,
+            "recall": 0.6666666666666665,
+            "threshold": 0.23547224700450897
+        }
+    },
+    "A3Benchmark-TS75": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13505402207374573
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.13505402207374573
+        }
+    },
+    "synthetic_72": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.750120639801025
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.750120639801025
+        }
+    },
+    "A3Benchmark-TS73": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15097372233867645
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15097372233867645
+        }
+    },
+    "A3Benchmark-TS74": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.34816208481788635
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.34816208481788635
+        }
+    },
+    "real_22": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 3.317377805709839
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 3.317377805709839
+        }
+    },
+    "synthetic_53": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.2292070388793945
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.2292070388793945
+        }
+    },
+    "A4Benchmark-TS47": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.1335251331329346
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.1335251331329346
+        }
+    },
+    "synthetic_6": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 5.989841938018799
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 5.989841938018799
+        }
+    },
+    "A3Benchmark-TS64": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17706909775733948
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.17706909775733948
+        }
+    },
+    "real_1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.563188076019287
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 1.563188076019287
+        }
+    },
+    "A3Benchmark-TS23": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.19691622257232666
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.19691622257232666
+        }
+    },
+    "A3Benchmark-TS13": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.24548454582691193
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.24548454582691193
+        }
+    },
+    "A4Benchmark-TS23": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.32492417097091675
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.32492417097091675
+        }
+    },
+    "A4Benchmark-TS1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.608906090259552
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.608906090259552
+        }
+    },
+    "synthetic_88": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.179793357849121
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.179793357849121
+        }
+    },
+    "A4Benchmark-TS64": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.07202000916004181
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.07202000916004181
+        }
+    },
+    "A4Benchmark-TS80": {
+        "best f1 under pa": {
+            "f1": 0.8135593220338977,
+            "precision": 0.8275862068965517,
+            "recall": 0.8,
+            "threshold": 0.003945111762732267
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6956521739130427,
+            "precision": 0.6153846153846153,
+            "recall": 0.7999999999999998,
+            "threshold": 0.003945111762732267
+        }
+    },
+    "real_3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 3.0926239490509033
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.0926239490509033
+        }
+    },
+    "A3Benchmark-TS49": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15812858939170837
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.15812858939170837
+        }
+    },
+    "synthetic_23": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.779551029205322
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.779551029205322
+        }
+    },
+    "A4Benchmark-TS30": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.15157242119312286
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.15157242119312286
+        }
+    },
+    "A4Benchmark-TS62": {
+        "best f1 under pa": {
+            "f1": 0.5546218487394954,
+            "precision": 0.38372093023255816,
+            "recall": 1.0,
+            "threshold": 0.0012083319015800953
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.293333333333333,
+            "precision": 0.171875,
+            "recall": 0.9999999999999999,
+            "threshold": 0.0012083319015800953
+        }
+    },
+    "A4Benchmark-TS75": {
+        "best f1 under pa": {
+            "f1": 0.6666666666666662,
+            "precision": 1.0,
+            "recall": 0.5,
+            "threshold": 0.09904813021421432
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.9999999999999999,
+            "recall": 0.49999999999999994,
+            "threshold": 0.09904813021421432
+        }
+    },
+    "A3Benchmark-TS35": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3855348527431488
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.3855348527431488
+        }
+    },
+    "real_46": {
+        "best f1 under pa": {
+            "f1": 0.9919999999999993,
+            "precision": 0.9841269841269841,
+            "recall": 1.0,
+            "threshold": 0.06089162081480026
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06089162081480026
+        }
+    },
+    "A4Benchmark-TS93": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.04442695528268814
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.04442695528268814
+        }
+    },
+    "real_32": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 5.828453063964844
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 5.828453063964844
+        }
+    },
+    "A4Benchmark-TS43": {
+        "best f1 under pa": {
+            "f1": 0.571428571428571,
+            "precision": 0.9999999999999999,
+            "recall": 0.4,
+            "threshold": 0.17692486941814423
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5714285714285708,
+            "precision": 0.9999999999999998,
+            "recall": 0.3999999999999999,
+            "threshold": 0.17692486941814423
+        }
+    },
+    "synthetic_63": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.463479042053223
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.463479042053223
+        }
+    },
+    "synthetic_4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 7.058283805847168
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.058283805847168
+        }
+    },
+    "real_20": {
+        "best f1 under pa": {
+            "f1": 0.8636363636363631,
+            "precision": 0.76,
+            "recall": 1.0,
+            "threshold": 0.04664059728384018
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.666666666666666,
+            "precision": 0.9999999999999996,
+            "recall": 0.4999999999999999,
+            "threshold": 6.579418659210205
+        }
+    },
+    "A3Benchmark-TS10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.28474706411361694
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.28474706411361694
+        }
+    },
+    "synthetic_81": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.847599983215332
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.847599983215332
+        }
+    },
+    "real_26": {
+        "best f1 under pa": {
+            "f1": 0.6033057851239665,
+            "precision": 0.4506172839506173,
+            "recall": 0.9125,
+            "threshold": 0.007260305341333151
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.16513761467889893,
+            "precision": 0.09183673469387756,
+            "recall": 0.818181818181818,
+            "threshold": 0.007260305341333151
+        }
+    },
+    "synthetic_89": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.3252854347229
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.3252854347229
+        }
+    },
+    "synthetic_7": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.129215240478516
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.129215240478516
+        }
+    },
+    "synthetic_75": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 4.358092784881592
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 4.358092784881592
+        }
+    },
+    "A3Benchmark-TS18": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.16083675622940063
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16083675622940063
+        }
+    },
+    "synthetic_16": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.080309867858887
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.080309867858887
+        }
+    },
+    "A3Benchmark-TS27": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1473783701658249
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1473783701658249
+        }
+    },
+    "synthetic_70": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.2311553955078125
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.2311553955078125
+        }
+    },
+    "synthetic_97": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.192277908325195
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.192277908325195
+        }
+    },
+    "synthetic_5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 7.180531024932861
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.180531024932861
+        }
+    },
+    "A4Benchmark-TS100": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2019658386707306
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2019658386707306
+        }
+    },
+    "A3Benchmark-TS25": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 3.044292449951172
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 3.044292449951172
+        }
+    },
+    "real_67": {
+        "best f1 under pa": {
+            "f1": 0.9696969696969692,
+            "precision": 0.9411764705882353,
+            "recall": 1.0,
+            "threshold": 6.609070777893066
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8999999999999991,
+            "precision": 0.818181818181818,
+            "recall": 0.9999999999999998,
+            "threshold": 6.609070777893066
+        }
+    },
+    "A3Benchmark-TS93": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10508802533149719
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.10508802533149719
+        }
+    },
+    "synthetic_54": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.19692863523960114
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.19692863523960114
+        }
+    },
+    "real_66": {
+        "best f1 under pa": {
+            "f1": 0.9777777777777772,
+            "precision": 0.9565217391304348,
+            "recall": 1.0,
+            "threshold": 6.107863903045654
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9090909090909084,
+            "precision": 0.8333333333333333,
+            "recall": 0.9999999999999998,
+            "threshold": 6.107863903045654
+        }
+    },
+    "synthetic_50": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.060544729232788
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 1.060544729232788
+        }
+    },
+    "A3Benchmark-TS78": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14165954291820526
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14165954291820526
+        }
+    },
+    "A3Benchmark-TS67": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14265760779380798
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.14265760779380798
+        }
+    },
+    "A3Benchmark-TS60": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22394797205924988
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.22394797205924988
+        }
+    },
+    "A4Benchmark-TS68": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.5377941131591797
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 1.5377941131591797
+        }
+    },
+    "A3Benchmark-TS3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2657330632209778
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2657330632209778
+        }
+    },
+    "A4Benchmark-TS61": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3210938572883606
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.3210938572883606
+        }
+    },
+    "real_24": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.35750168561935425
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.35750168561935425
+        }
+    },
+    "A4Benchmark-TS10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.27457013726234436
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.27457013726234436
+        }
+    },
+    "A3Benchmark-TS81": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14082744717597961
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14082744717597961
+        }
+    },
+    "A3Benchmark-TS39": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10405461490154266
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.10405461490154266
+        }
+    },
+    "synthetic_31": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.6919093132019043
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.6919093132019043
+        }
+    },
+    "A3Benchmark-TS80": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10424932092428207
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.10424932092428207
+        }
+    },
+    "synthetic_92": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 3.5941810607910156
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.5941810607910156
+        }
+    },
+    "real_53": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3564148247241974
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3564148247241974
+        }
+    },
+    "A3Benchmark-TS41": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17466840147972107
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.17466840147972107
+        }
+    },
+    "A3Benchmark-TS72": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.11061317473649979
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.11061317473649979
+        }
+    },
+    "A3Benchmark-TS30": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.25933894515037537
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.25933894515037537
+        }
+    },
+    "A3Benchmark-TS21": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.24422626197338104
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.24422626197338104
+        }
+    },
+    "real_12": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.089057445526123
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.089057445526123
+        }
+    },
+    "synthetic_64": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.631077289581299
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.631077289581299
+        }
+    },
+    "real_37": {
+        "best f1 under pa": {
+            "f1": 0.9777777777777772,
+            "precision": 0.9565217391304348,
+            "recall": 1.0,
+            "threshold": 0.2096417248249054
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8333333333333327,
+            "precision": 0.7142857142857142,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2096417248249054
+        }
+    },
+    "synthetic_85": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.218028545379639
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.218028545379639
+        }
+    },
+    "synthetic_37": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.344963550567627
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.344963550567627
+        }
+    },
+    "synthetic_34": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.64872145652771
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.64872145652771
+        }
+    },
+    "A3Benchmark-TS43": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15413987636566162
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.15413987636566162
+        }
+    },
+    "A3Benchmark-TS14": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17101947963237762
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17101947963237762
+        }
+    },
+    "A4Benchmark-TS18": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.355057954788208
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.355057954788208
+        }
+    },
+    "synthetic_82": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 3.1104252338409424
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.1104252338409424
+        }
+    },
+    "A4Benchmark-TS3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.404631495475769
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.404631495475769
+        }
+    },
+    "real_10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3888925611972809
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.3888925611972809
+        }
+    },
+    "A4Benchmark-TS40": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.0996804237365723
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.0996804237365723
+        }
+    },
+    "real_9": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 5.828816890716553
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 5.828816890716553
+        }
+    },
+    "A3Benchmark-TS52": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1580556035041809
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.1580556035041809
+        }
+    },
+    "synthetic_99": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.8295304775238037
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.8295304775238037
+        }
+    },
+    "synthetic_17": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 3.37603759765625
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.37603759765625
+        }
+    },
+    "A4Benchmark-TS34": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.19406454265117645
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.19406454265117645
+        }
+    },
+    "A4Benchmark-TS32": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.6712824702262878
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.6712824702262878
+        }
+    },
+    "A3Benchmark-TS26": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17892920970916748
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.17892920970916748
+        }
+    },
+    "A4Benchmark-TS28": {
+        "best f1 under pa": {
+            "f1": 0.9655172413793098,
+            "precision": 0.9333333333333333,
+            "recall": 1.0,
+            "threshold": 0.06828030943870544
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9032258064516123,
+            "precision": 0.8235294117647058,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06828030943870544
+        }
+    },
+    "A4Benchmark-TS98": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.035543106496334076
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.035543106496334076
+        }
+    },
+    "real_55": {
+        "best f1 under pa": {
+            "f1": 0.8124999999999994,
+            "precision": 0.9999999999999999,
+            "recall": 0.6842105263157895,
+            "threshold": 0.19549453258514404
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.9999999999999998,
+            "recall": 0.6666666666666665,
+            "threshold": 0.19549453258514404
+        }
+    },
+    "A4Benchmark-TS49": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05217200145125389
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05217200145125389
+        }
+    },
+    "synthetic_35": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.201526165008545
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.201526165008545
+        }
+    },
+    "A3Benchmark-TS98": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.16156907379627228
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16156907379627228
+        }
+    },
+    "A4Benchmark-TS77": {
+        "best f1 under pa": {
+            "f1": 0.6792452830188673,
+            "precision": 0.5142857142857142,
+            "recall": 1.0,
+            "threshold": 0.008915803395211697
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.9999999999999999,
+            "recall": 0.49999999999999994,
+            "threshold": 0.09720662236213684
+        }
+    },
+    "A3Benchmark-TS69": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.2828325033187866
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2828325033187866
+        }
+    },
+    "A3Benchmark-TS33": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10497067123651505
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.10497067123651505
+        }
+    },
+    "A3Benchmark-TS95": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1332155466079712
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1332155466079712
+        }
+    },
+    "real_52": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14737434685230255
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.14737434685230255
+        }
+    },
+    "real_43": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14994992315769196
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.14994992315769196
+        }
+    },
+    "A3Benchmark-TS45": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.25330650806427
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.25330650806427
+        }
+    },
+    "A4Benchmark-TS25": {
+        "best f1 under pa": {
+            "f1": 0.6315789473684205,
+            "precision": 0.6,
+            "recall": 0.6666666666666666,
+            "threshold": 0.13209865987300873
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.44444444444444386,
+            "precision": 0.33333333333333326,
+            "recall": 0.6666666666666665,
+            "threshold": 0.13209865987300873
+        }
+    },
+    "real_63": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1971958875656128
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.1971958875656128
+        }
+    },
+    "A4Benchmark-TS11": {
+        "best f1 under pa": {
+            "f1": 0.7499999999999993,
+            "precision": 0.6,
+            "recall": 0.9999999999999999,
+            "threshold": 0.08809468150138855
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.4999999999999995,
+            "precision": 0.33333333333333326,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08809468150138855
+        }
+    },
+    "A4Benchmark-TS2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.29193511605262756
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.29193511605262756
+        }
+    },
+    "A4Benchmark-TS20": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.02217560075223446
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.02217560075223446
+        }
+    },
+    "A4Benchmark-TS52": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.14973418414592743
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.14973418414592743
+        }
+    },
+    "A3Benchmark-TS38": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.30951735377311707
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.30951735377311707
+        }
+    },
+    "A3Benchmark-TS37": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18352608382701874
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.18352608382701874
+        }
+    },
+    "A4Benchmark-TS72": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.30274850130081177
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.30274850130081177
+        }
+    },
+    "real_15": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21863792836666107
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.21863792836666107
+        }
+    },
+    "synthetic_1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 8.029808044433594
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 8.029808044433594
+        }
+    },
+    "A3Benchmark-TS89": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13662832975387573
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.13662832975387573
+        }
+    },
+    "A4Benchmark-TS60": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.11620647460222244
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.11620647460222244
+        }
+    },
+    "real_6": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 2.346513271331787
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.346513271331787
+        }
+    },
+    "A3Benchmark-TS36": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.27721917629241943
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.27721917629241943
+        }
+    },
+    "A3Benchmark-TS66": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 7.2146501541137695
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.2146501541137695
+        }
+    },
+    "real_29": {
+        "best f1 under pa": {
+            "f1": 0.8399999999999995,
+            "precision": 0.7241379310344828,
+            "recall": 1.0,
+            "threshold": 0.013475910760462284
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7692307692307686,
+            "precision": 0.8333333333333333,
+            "recall": 0.7142857142857142,
+            "threshold": 0.2077338546514511
+        }
+    },
+    "A4Benchmark-TS36": {
+        "best f1 under pa": {
+            "f1": 0.8737864077669897,
+            "precision": 0.7758620689655172,
+            "recall": 1.0,
+            "threshold": 0.029579341411590576
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8275862068965512,
+            "precision": 0.9230769230769229,
+            "recall": 0.75,
+            "threshold": 0.06420234590768814
+        }
+    },
+    "synthetic_100": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.063735485076904
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.063735485076904
+        }
+    },
+    "synthetic_87": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.945072889328003
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.945072889328003
+        }
+    },
+    "real_57": {
+        "best f1 under pa": {
+            "f1": 0.7741935483870962,
+            "precision": 0.9230769230769229,
+            "recall": 0.6666666666666666,
+            "threshold": 7.179213523864746
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7272727272727265,
+            "precision": 0.7999999999999998,
+            "recall": 0.6666666666666665,
+            "threshold": 7.179213523864746
+        }
+    },
+    "real_40": {
+        "best f1 under pa": {
+            "f1": 0.6164383561643831,
+            "precision": 0.44554455445544555,
+            "recall": 1.0,
+            "threshold": 0.01037968136370182
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.3636363636363631,
+            "precision": 0.3999999999999999,
+            "recall": 0.33333333333333326,
+            "threshold": 0.16961897909641266
+        }
+    },
+    "A3Benchmark-TS77": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17628204822540283
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17628204822540283
+        }
+    },
+    "A3Benchmark-TS56": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.8037173748016357
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 1.8037173748016357
+        }
+    },
+    "synthetic_56": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 7.017361164093018
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.017361164093018
+        }
+    },
+    "A4Benchmark-TS70": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.26060909032821655
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.26060909032821655
+        }
+    },
+    "A3Benchmark-TS15": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2562415897846222
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2562415897846222
+        }
+    },
+    "A3Benchmark-TS17": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 4.39300012588501
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 4.39300012588501
+        }
+    },
+    "A3Benchmark-TS54": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15047815442085266
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15047815442085266
+        }
+    },
+    "synthetic_60": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 8.261645317077637
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 8.261645317077637
+        }
+    },
+    "A4Benchmark-TS21": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15874607861042023
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.15874607861042023
+        }
+    },
+    "synthetic_12": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.6430292725563049
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.6430292725563049
+        }
+    },
+    "A3Benchmark-TS92": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1582752913236618
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1582752913236618
+        }
+    },
+    "synthetic_15": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.1259984970092773
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.1259984970092773
+        }
+    },
+    "A4Benchmark-TS65": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12375642359256744
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12375642359256744
+        }
+    },
+    "A3Benchmark-TS100": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.15364061295986176
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.15364061295986176
+        }
+    },
+    "A3Benchmark-TS47": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.09538501501083374
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.09538501501083374
+        }
+    },
+    "A3Benchmark-TS55": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1861341893672943
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1861341893672943
+        }
+    },
+    "A4Benchmark-TS58": {
+        "best f1 under pa": {
+            "f1": 0.9729729729729725,
+            "precision": 0.9473684210526315,
+            "recall": 1.0,
+            "threshold": 0.04351929947733879
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9230769230769225,
+            "precision": 0.857142857142857,
+            "recall": 0.9999999999999999,
+            "threshold": 0.04351929947733879
+        }
+    },
+    "synthetic_41": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.380602836608887
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.380602836608887
+        }
+    },
+    "synthetic_19": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 3.2325258255004883
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.2325258255004883
+        }
+    },
+    "synthetic_77": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.532199859619141
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.532199859619141
+        }
+    },
+    "A3Benchmark-TS48": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12104770541191101
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.12104770541191101
+        }
+    },
+    "synthetic_79": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.016950607299805
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.016950607299805
+        }
+    },
+    "synthetic_76": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.228246688842773
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.228246688842773
+        }
+    },
+    "real_60": {
+        "best f1 under pa": {
+            "f1": 0.901960784313725,
+            "precision": 0.8214285714285714,
+            "recall": 1.0,
+            "threshold": 0.012168128974735737
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.9999999999999998,
+            "recall": 0.6666666666666665,
+            "threshold": 0.14309623837471008
+        }
+    },
+    "A3Benchmark-TS28": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.36003372073173523
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.36003372073173523
+        }
+    },
+    "real_34": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.29904425144195557
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.29904425144195557
+        }
+    },
+    "synthetic_80": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 3.0356550216674805
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.0356550216674805
+        }
+    },
+    "synthetic_30": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.802528381347656
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.802528381347656
+        }
+    },
+    "real_8": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.0996513366699219
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.0996513366699219
+        }
+    },
+    "A3Benchmark-TS2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18507446348667145
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18507446348667145
+        }
+    },
+    "synthetic_67": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.703161716461182
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.703161716461182
+        }
+    },
+    "A4Benchmark-TS13": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.35158953070640564
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.35158953070640564
+        }
+    },
+    "A4Benchmark-TS5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.13703952729701996
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.13703952729701996
+        }
+    },
+    "synthetic_62": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 8.352559089660645
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 8.352559089660645
+        }
+    },
+    "A4Benchmark-TS57": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.46500951051712036
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.46500951051712036
+        }
+    },
+    "A3Benchmark-TS65": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22459207475185394
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.22459207475185394
+        }
+    },
+    "A3Benchmark-TS61": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.09909257292747498
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.09909257292747498
+        }
+    },
+    "A4Benchmark-TS59": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.022545836865901947
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.022545836865901947
+        }
+    },
+    "A3Benchmark-TS6": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.23828428983688354
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.23828428983688354
+        }
+    },
+    "A4Benchmark-TS53": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3569669723510742
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.3569669723510742
+        }
+    },
+    "A3Benchmark-TS94": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.28341785073280334
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.28341785073280334
+        }
+    },
+    "synthetic_3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 7.497708797454834
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.497708797454834
+        }
+    },
+    "synthetic_38": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.6799001693725586
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.6799001693725586
+        }
+    },
+    "A4Benchmark-TS87": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.522947072982788
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 2.522947072982788
+        }
+    },
+    "A3Benchmark-TS53": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.20182035863399506
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.20182035863399506
+        }
+    },
+    "A4Benchmark-TS85": {
+        "best f1 under pa": {
+            "f1": 0.8807339449541279,
+            "precision": 0.7868852459016393,
+            "recall": 1.0,
+            "threshold": 0.01691124215722084
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7111111111111106,
+            "precision": 0.5517241379310345,
+            "recall": 1.0,
+            "threshold": 0.01691124215722084
+        }
+    },
+    "real_50": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.2283309698104858
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 1.2283309698104858
+        }
+    },
+    "synthetic_27": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.832165241241455
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.832165241241455
+        }
+    },
+    "synthetic_40": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.7410658597946167
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.7410658597946167
+        }
+    },
+    "A3Benchmark-TS63": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.27617713809013367
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.27617713809013367
+        }
+    },
+    "synthetic_84": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.644540309906006
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.644540309906006
+        }
+    },
+    "synthetic_52": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.0916261672973633
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 1.0916261672973633
+        }
+    },
+    "A3Benchmark-TS4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.3893600702285767
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.3893600702285767
+        }
+    },
+    "synthetic_90": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.778665542602539
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.778665542602539
+        }
+    },
+    "real_19": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 2.874903440475464
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 2.874903440475464
+        }
+    },
+    "A3Benchmark-TS44": {
+        "best f1 under pa": {
+            "f1": 0.9892473118279564,
+            "precision": 0.9787234042553191,
+            "recall": 1.0,
+            "threshold": 0.1836700290441513
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9696969696969692,
+            "precision": 0.9411764705882353,
+            "recall": 1.0,
+            "threshold": 0.1836700290441513
+        }
+    },
+    "A4Benchmark-TS15": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.23369871079921722
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.23369871079921722
+        }
+    },
+    "synthetic_43": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 3.5541529655456543
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 3.5541529655456543
+        }
+    },
+    "A4Benchmark-TS90": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22286587953567505
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.22286587953567505
+        }
+    },
+    "synthetic_47": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 4.2033610343933105
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 4.2033610343933105
+        }
+    },
+    "A3Benchmark-TS86": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1939031183719635
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1939031183719635
+        }
+    },
+    "real_23": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05489402636885643
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.05489402636885643
+        }
+    },
+    "real_65": {
+        "best f1 under pa": {
+            "f1": 0.9275362318840574,
+            "precision": 0.8648648648648649,
+            "recall": 1.0,
+            "threshold": 1.4821162223815918
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.9999999999999998,
+            "recall": 0.6666666666666665,
+            "threshold": 6.883766174316406
+        }
+    },
+    "real_45": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.001160144805908
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.001160144805908
+        }
+    },
+    "synthetic_58": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.057440280914307
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.057440280914307
+        }
+    },
+    "A4Benchmark-TS7": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.00246752449311316
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.00246752449311316
+        }
+    },
+    "real_30": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.7053080797195435
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.7053080797195435
+        }
+    },
+    "real_27": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.16819442808628082
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16819442808628082
+        }
+    },
+    "A3Benchmark-TS83": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13938023149967194
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.13938023149967194
+        }
+    },
+    "synthetic_2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 7.418147087097168
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.418147087097168
+        }
+    },
+    "synthetic_73": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.42981481552124
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.42981481552124
+        }
+    },
+    "A3Benchmark-TS84": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.26250356435775757
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.26250356435775757
+        }
+    },
+    "A4Benchmark-TS89": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22055180370807648
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.22055180370807648
+        }
+    },
+    "synthetic_91": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.146452903747559
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.146452903747559
+        }
+    },
+    "synthetic_44": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 7.5373358726501465
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.5373358726501465
+        }
+    },
+    "A3Benchmark-TS58": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3376643657684326
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.3376643657684326
+        }
+    },
+    "A4Benchmark-TS50": {
+        "best f1 under pa": {
+            "f1": 0.7499999999999994,
+            "precision": 1.0,
+            "recall": 0.6,
+            "threshold": 1.238085389137268
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7499999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.5999999999999999,
+            "threshold": 1.238085389137268
+        }
+    },
+    "A3Benchmark-TS29": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.355130672454834
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.355130672454834
+        }
+    },
+    "A4Benchmark-TS12": {
+        "best f1 under pa": {
+            "f1": 0.4999999999999995,
+            "precision": 0.9999999999999999,
+            "recall": 0.3333333333333333,
+            "threshold": 1.1597621440887451
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.49999999999999944,
+            "precision": 0.9999999999999996,
+            "recall": 0.33333333333333326,
+            "threshold": 1.1597621440887451
+        }
+    },
+    "A4Benchmark-TS27": {
+        "best f1 under pa": {
+            "f1": 0.47999999999999954,
+            "precision": 0.9999999999999999,
+            "recall": 0.3157894736842105,
+            "threshold": 0.06441514194011688
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.4705882352941172,
+            "precision": 0.9999999999999998,
+            "recall": 0.30769230769230765,
+            "threshold": 0.06441514194011688
+        }
+    },
+    "synthetic_36": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.16412097215652466
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.16412097215652466
+        }
+    },
+    "A3Benchmark-TS82": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3135855793952942
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.3135855793952942
+        }
+    },
+    "A4Benchmark-TS82": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.10883442312479019
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.10883442312479019
+        }
+    },
+    "A4Benchmark-TS94": {
+        "best f1 under pa": {
+            "f1": 0.4999999999999995,
+            "precision": 0.9999999999999999,
+            "recall": 0.3333333333333333,
+            "threshold": 0.20227308571338654
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.4999999999999995,
+            "precision": 0.9999999999999998,
+            "recall": 0.33333333333333326,
+            "threshold": 0.20227308571338654
+        }
+    },
+    "A3Benchmark-TS22": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.7154086828231812
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.7154086828231812
+        }
+    },
+    "real_47": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08440080285072327
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08440080285072327
+        }
+    },
+    "A3Benchmark-TS1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13958679139614105
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.13958679139614105
+        }
+    },
+    "A4Benchmark-TS95": {
+        "best f1 under pa": {
+            "f1": 0.9729729729729725,
+            "precision": 0.9473684210526315,
+            "recall": 1.0,
+            "threshold": 0.02497083507478237
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9230769230769225,
+            "precision": 0.857142857142857,
+            "recall": 0.9999999999999999,
+            "threshold": 0.02497083507478237
+        }
+    },
+    "synthetic_46": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 4.580401420593262
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 4.580401420593262
+        }
+    },
+    "synthetic_66": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 4.4511308670043945
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 4.4511308670043945
+        }
+    },
+    "A4Benchmark-TS39": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.218255877494812
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.218255877494812
+        }
+    },
+    "A4Benchmark-TS22": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.8202330470085144
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.8202330470085144
+        }
+    },
+    "A4Benchmark-TS76": {
+        "best f1 under pa": {
+            "f1": 0.4999999999999995,
+            "precision": 0.9999999999999999,
+            "recall": 0.3333333333333333,
+            "threshold": 0.17164979875087738
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.49999999999999944,
+            "precision": 0.9999999999999996,
+            "recall": 0.33333333333333326,
+            "threshold": 0.17164979875087738
+        }
+    },
+    "A3Benchmark-TS87": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1823129504919052
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.1823129504919052
+        }
+    },
+    "synthetic_98": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.132246971130371
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.132246971130371
+        }
+    },
+    "synthetic_71": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 6.574635982513428
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.574635982513428
+        }
+    },
+    "A3Benchmark-TS85": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.20309880375862122
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.20309880375862122
+        }
+    },
+    "synthetic_57": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.9403175711631775
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.9403175711631775
+        }
+    },
+    "synthetic_69": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 7.146519184112549
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.146519184112549
+        }
+    },
+    "synthetic_49": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 6.064480781555176
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 6.064480781555176
+        }
+    }
+}

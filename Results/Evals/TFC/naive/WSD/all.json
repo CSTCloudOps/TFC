@@ -1,0 +1,3222 @@
+{
+    "177": {
+        "best f1 under pa": {
+            "f1": 0.9442622950819667,
+            "precision": 0.8944099378881988,
+            "recall": 1.0,
+            "threshold": 0.013291162438690662
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5853658536585361,
+            "precision": 0.41379310344827586,
+            "recall": 0.9999999999999999,
+            "threshold": 0.013291162438690662
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.37037037037037,
+            "precision": 0.22727272727272727,
+            "recall": 0.9999999999999998,
+            "threshold": 0.013291162438690662
+        }
+    },
+    "183": {
+        "best f1 under pa": {
+            "f1": 0.9819819819819814,
+            "precision": 0.9646017699115044,
+            "recall": 1.0,
+            "threshold": 0.03842952102422714
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8749999999999994,
+            "precision": 0.7777777777777778,
+            "recall": 0.9999999999999999,
+            "threshold": 0.03842952102422714
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999994,
+            "precision": 0.7499999999999999,
+            "recall": 0.857142857142857,
+            "threshold": 0.0944056510925293
+        }
+    },
+    "159": {
+        "best f1 under pa": {
+            "f1": 0.9855907780979821,
+            "precision": 0.9715909090909091,
+            "recall": 1.0,
+            "threshold": 0.039010483771562576
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9387755102040811,
+            "precision": 0.9583333333333334,
+            "recall": 0.92,
+            "threshold": 0.07628446072340012
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.916666666666666,
+            "precision": 0.9166666666666665,
+            "recall": 0.9166666666666665,
+            "threshold": 0.07628446072340012
+        }
+    },
+    "153": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03502225503325462
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03502225503325462
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03502225503325462
+        }
+    },
+    "201": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.07396437972784042
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.07396437972784042
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.07396437972784042
+        }
+    },
+    "21": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3562479019165039
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.3562479019165039
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.3562479019165039
+        }
+    },
+    "111": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.340191125869751
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.340191125869751
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.340191125869751
+        }
+    },
+    "156": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.04059554636478424
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.04059554636478424
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.04059554636478424
+        }
+    },
+    "32": {
+        "best f1 under pa": {
+            "f1": 0.9751381215469608,
+            "precision": 0.9514824797843666,
+            "recall": 1.0,
+            "threshold": 0.012356726452708244
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9148936170212761,
+            "precision": 0.8775510204081632,
+            "recall": 0.9555555555555556,
+            "threshold": 0.01899961195886135
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8780487804878042,
+            "precision": 0.9,
+            "recall": 0.8571428571428571,
+            "threshold": 0.02209140732884407
+        }
+    },
+    "50": {
+        "best f1 under pa": {
+            "f1": 0.9922077922077917,
+            "precision": 0.9845360824742269,
+            "recall": 1.0,
+            "threshold": 0.042379967868328094
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8571428571428565,
+            "precision": 0.7499999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.042379967868328094
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999992,
+            "precision": 0.9999999999999996,
+            "recall": 0.6666666666666665,
+            "threshold": 0.09727664291858673
+        }
+    },
+    "35": {
+        "best f1 under pa": {
+            "f1": 0.9984544049459037,
+            "precision": 0.9969135802469136,
+            "recall": 1.0,
+            "threshold": 0.04032988101243973
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9818181818181813,
+            "precision": 0.9642857142857143,
+            "recall": 1.0,
+            "threshold": 0.04032988101243973
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9523809523809517,
+            "precision": 0.909090909090909,
+            "recall": 0.9999999999999998,
+            "threshold": 0.04032988101243973
+        }
+    },
+    "186": {
+        "best f1 under pa": {
+            "f1": 0.9956584659913164,
+            "precision": 0.9913544668587896,
+            "recall": 1.0,
+            "threshold": 0.10088211297988892
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9333333333333327,
+            "precision": 0.9999999999999999,
+            "recall": 0.875,
+            "threshold": 0.189655140042305
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9090909090909084,
+            "precision": 0.9999999999999998,
+            "recall": 0.8333333333333333,
+            "threshold": 0.189655140042305
+        }
+    },
+    "57": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.015881532803177834
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.015881532803177834
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.015881532803177834
+        }
+    },
+    "31": {
+        "best f1 under pa": {
+            "f1": 0.9985007496251869,
+            "precision": 0.9970059880239521,
+            "recall": 1.0,
+            "threshold": 0.01530363503843546
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9882352941176464,
+            "precision": 0.9767441860465116,
+            "recall": 1.0,
+            "threshold": 0.01530363503843546
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9756097560975604,
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "threshold": 0.01530363503843546
+        }
+    },
+    "188": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.09153871238231659
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.09153871238231659
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.09153871238231659
+        }
+    },
+    "205": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 4.416594982147217
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 4.416594982147217
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 4.416594982147217
+        }
+    },
+    "70": {
+        "best f1 under pa": {
+            "f1": 0.9974683544303792,
+            "precision": 0.9949494949494949,
+            "recall": 1.0,
+            "threshold": 0.06330672651529312
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9599999999999992,
+            "precision": 0.9230769230769229,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06330672651529312
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06330672651529312
+        }
+    },
+    "15": {
+        "best f1 under pa": {
+            "f1": 0.9952153110047841,
+            "precision": 0.9904761904761905,
+            "recall": 1.0,
+            "threshold": 0.020099088549613953
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9189189189189183,
+            "precision": 0.85,
+            "recall": 1.0,
+            "threshold": 0.020099088549613953
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7692307692307686,
+            "precision": 0.6249999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.020099088549613953
+        }
+    },
+    "117": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.1381316184997559
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 1.1381316184997559
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 1.1381316184997559
+        }
+    },
+    "74": {
+        "best f1 under pa": {
+            "f1": 0.9871559633027517,
+            "precision": 0.9746376811594203,
+            "recall": 1.0,
+            "threshold": 0.0008833725587464869
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8292682926829262,
+            "precision": 0.7083333333333334,
+            "recall": 1.0,
+            "threshold": 0.0008833725587464869
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7272727272727265,
+            "precision": 0.7999999999999998,
+            "recall": 0.6666666666666665,
+            "threshold": 0.00286723836325109
+        }
+    },
+    "94": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.07598947733640671
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.07598947733640671
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.07598947733640671
+        }
+    },
+    "73": {
+        "best f1 under pa": {
+            "f1": 0.9943714821763597,
+            "precision": 0.9888059701492538,
+            "recall": 1.0,
+            "threshold": 0.11090166866779327
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8799999999999992,
+            "precision": 0.7857142857142856,
+            "recall": 0.9999999999999999,
+            "threshold": 0.11090166866779327
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999992,
+            "precision": 0.9999999999999996,
+            "recall": 0.6666666666666665,
+            "threshold": 0.5630490779876709
+        }
+    },
+    "38": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.004878920037299395
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.004878920037299395
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.004878920037299395
+        }
+    },
+    "116": {
+        "best f1 under pa": {
+            "f1": 0.9993131868131861,
+            "precision": 0.9986273164035689,
+            "recall": 1.0,
+            "threshold": 0.01692996732890606
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6999999999999994,
+            "precision": 0.5384615384615384,
+            "recall": 0.9999999999999999,
+            "threshold": 0.01692996732890606
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.2499999999999997,
+            "precision": 0.14285714285714285,
+            "recall": 0.9999999999999989,
+            "threshold": 0.01692996732890606
+        }
+    },
+    "72": {
+        "best f1 under pa": {
+            "f1": 0.9906542056074762,
+            "precision": 0.9814814814814815,
+            "recall": 1.0,
+            "threshold": 0.020617874339222908
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8695652173913037,
+            "precision": 0.9999999999999998,
+            "recall": 0.7692307692307692,
+            "threshold": 0.10845249891281128
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8571428571428564,
+            "precision": 0.9999999999999997,
+            "recall": 0.7499999999999999,
+            "threshold": 0.10845249891281128
+        }
+    },
+    "53": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.18945343792438507
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.18945343792438507
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.18945343792438507
+        }
+    },
+    "160": {
+        "best f1 under pa": {
+            "f1": 0.9976247030878854,
+            "precision": 0.995260663507109,
+            "recall": 1.0,
+            "threshold": 0.020715219900012016
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9787234042553186,
+            "precision": 0.9583333333333334,
+            "recall": 1.0,
+            "threshold": 0.020715219900012016
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.956521739130434,
+            "precision": 0.9166666666666665,
+            "recall": 0.9999999999999999,
+            "threshold": 0.020715219900012016
+        }
+    },
+    "145": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.022365029901266098
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.022365029901266098
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.022365029901266098
+        }
+    },
+    "58": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.1254419982433319
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1254419982433319
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.1254419982433319
+        }
+    },
+    "187": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2471609115600586
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.2471609115600586
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.2471609115600586
+        }
+    },
+    "59": {
+        "best f1 under pa": {
+            "f1": 0.8947368421052626,
+            "precision": 0.8095238095238095,
+            "recall": 1.0,
+            "threshold": 0.25381040573120117
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6363636363636358,
+            "precision": 0.4666666666666666,
+            "recall": 0.9999999999999999,
+            "threshold": 0.25381040573120117
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.4999999999999995,
+            "precision": 0.33333333333333326,
+            "recall": 0.9999999999999998,
+            "threshold": 0.25381040573120117
+        }
+    },
+    "172": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.009762606583535671
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.009762606583535671
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.009762606583535671
+        }
+    },
+    "97": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.31448274850845337
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.31448274850845337
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.31448274850845337
+        }
+    },
+    "36": {
+        "best f1 under pa": {
+            "f1": 0.9927007299270069,
+            "precision": 0.9855072463768116,
+            "recall": 1.0,
+            "threshold": 0.02949102222919464
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9523809523809518,
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "threshold": 0.02949102222919464
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.02949102222919464
+        }
+    },
+    "9": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.25373953580856323
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.25373953580856323
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.25373953580856323
+        }
+    },
+    "170": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21530550718307495
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.21530550718307495
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.21530550718307495
+        }
+    },
+    "79": {
+        "best f1 under pa": {
+            "f1": 0.9787234042553186,
+            "precision": 0.9583333333333334,
+            "recall": 1.0,
+            "threshold": 0.020341305062174797
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8571428571428567,
+            "precision": 0.8181818181818182,
+            "recall": 0.9,
+            "threshold": 0.03276732936501503
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7368421052631572,
+            "precision": 0.6363636363636362,
+            "recall": 0.8749999999999998,
+            "threshold": 0.03276732936501503
+        }
+    },
+    "190": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.31527435779571533
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.31527435779571533
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.31527435779571533
+        }
+    },
+    "147": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.023023296147584915
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.023023296147584915
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.023023296147584915
+        }
+    },
+    "197": {
+        "best f1 under pa": {
+            "f1": 0.9069767441860459,
+            "precision": 0.8297872340425532,
+            "recall": 1.0,
+            "threshold": 0.2183150351047516
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5999999999999994,
+            "precision": 0.4285714285714285,
+            "recall": 0.9999999999999999,
+            "threshold": 0.2183150351047516
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.42857142857142805,
+            "precision": 0.2727272727272727,
+            "recall": 0.9999999999999997,
+            "threshold": 0.2183150351047516
+        }
+    },
+    "161": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.11105998605489731
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.11105998605489731
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.11105998605489731
+        }
+    },
+    "26": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.392768919467926
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.392768919467926
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.392768919467926
+        }
+    },
+    "149": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.013253889046609402
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.013253889046609402
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.013253889046609402
+        }
+    },
+    "137": {
+        "best f1 under pa": {
+            "f1": 0.9688581314878887,
+            "precision": 0.9395973154362416,
+            "recall": 1.0,
+            "threshold": 0.0013045708183199167
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999996,
+            "precision": 0.7058823529411765,
+            "recall": 0.9230769230769231,
+            "threshold": 0.0019422083860263228
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.6923076923076916,
+            "precision": 0.6428571428571428,
+            "recall": 0.7499999999999999,
+            "threshold": 0.0023942936677485704
+        }
+    },
+    "46": {
+        "best f1 under pa": {
+            "f1": 0.9960348929421089,
+            "precision": 0.9921011058451816,
+            "recall": 1.0,
+            "threshold": 0.09724604338407516
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8235294117647051,
+            "precision": 0.8749999999999998,
+            "recall": 0.7777777777777777,
+            "threshold": 0.4087669849395752
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.666666666666666,
+            "precision": 0.6666666666666665,
+            "recall": 0.6666666666666665,
+            "threshold": 0.4087669849395752
+        }
+    },
+    "71": {
+        "best f1 under pa": {
+            "f1": 0.9891067538126356,
+            "precision": 0.978448275862069,
+            "recall": 1.0,
+            "threshold": 0.01621934399008751
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8571428571428567,
+            "precision": 0.75,
+            "recall": 1.0,
+            "threshold": 0.01621934399008751
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7272727272727265,
+            "precision": 0.6666666666666665,
+            "recall": 0.7999999999999998,
+            "threshold": 0.039461925625801086
+        }
+    },
+    "112": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.028908537700772285
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.028908537700772285
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.028908537700772285
+        }
+    },
+    "181": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.043092068284749985
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.043092068284749985
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.043092068284749985
+        }
+    },
+    "164": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.7864318490028381
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.7864318490028381
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.7864318490028381
+        }
+    },
+    "123": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1540730595588684
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.1540730595588684
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.1540730595588684
+        }
+    },
+    "96": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.4121732711791992
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.4121732711791992
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.4121732711791992
+        }
+    },
+    "132": {
+        "best f1 under pa": {
+            "f1": 0.9944134078212286,
+            "precision": 0.9888888888888889,
+            "recall": 1.0,
+            "threshold": 0.17275147140026093
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9696969696969692,
+            "precision": 0.9411764705882353,
+            "recall": 1.0,
+            "threshold": 0.17275147140026093
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9411764705882346,
+            "precision": 0.8888888888888887,
+            "recall": 0.9999999999999998,
+            "threshold": 0.17275147140026093
+        }
+    },
+    "176": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.6955285668373108
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.6955285668373108
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.6955285668373108
+        }
+    },
+    "108": {
+        "best f1 under pa": {
+            "f1": 0.9909909909909903,
+            "precision": 0.9821428571428571,
+            "recall": 1.0,
+            "threshold": 0.06092090904712677
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9411764705882346,
+            "precision": 0.8888888888888887,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06092090904712677
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06092090904712677
+        }
+    },
+    "148": {
+        "best f1 under pa": {
+            "f1": 0.9879032258064511,
+            "precision": 0.9760956175298805,
+            "recall": 1.0,
+            "threshold": 0.01876133121550083
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9268292682926823,
+            "precision": 0.8636363636363636,
+            "recall": 1.0,
+            "threshold": 0.01876133121550083
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8571428571428567,
+            "precision": 0.75,
+            "recall": 1.0,
+            "threshold": 0.01876133121550083
+        }
+    },
+    "14": {
+        "best f1 under pa": {
+            "f1": 0.9694323144104797,
+            "precision": 0.940677966101695,
+            "recall": 1.0,
+            "threshold": 0.012019244022667408
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9374999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.8823529411764706,
+            "threshold": 0.05622999370098114
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9333333333333327,
+            "precision": 0.9999999999999999,
+            "recall": 0.8749999999999998,
+            "threshold": 0.05622999370098114
+        }
+    },
+    "142": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.005552330985665321
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.005552330985665321
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.005552330985665321
+        }
+    },
+    "154": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.007568053435534239
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.007568053435534239
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.007568053435534239
+        }
+    },
+    "200": {
+        "best f1 under pa": {
+            "f1": 0.950819672131147,
+            "precision": 0.90625,
+            "recall": 1.0,
+            "threshold": 0.06463439017534256
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.49999999999999994,
+            "recall": 0.9999999999999997,
+            "threshold": 0.06463439017534256
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.39999999999999947,
+            "precision": 0.24999999999999994,
+            "recall": 0.9999999999999989,
+            "threshold": 0.06463439017534256
+        }
+    },
+    "122": {
+        "best f1 under pa": {
+            "f1": 0.9858156028368787,
+            "precision": 1.0,
+            "recall": 0.972027972027972,
+            "threshold": 0.27245819568634033
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9230769230769225,
+            "precision": 0.9999999999999999,
+            "recall": 0.857142857142857,
+            "threshold": 0.27245819568634033
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999992,
+            "precision": 0.9999999999999996,
+            "recall": 0.6666666666666665,
+            "threshold": 0.27245819568634033
+        }
+    },
+    "134": {
+        "best f1 under pa": {
+            "f1": 0.9873417721518981,
+            "precision": 0.975,
+            "recall": 1.0,
+            "threshold": 0.07036402821540833
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8799999999999993,
+            "precision": 0.9166666666666665,
+            "recall": 0.846153846153846,
+            "threshold": 0.09657905250787735
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999993,
+            "precision": 0.7999999999999998,
+            "recall": 0.7999999999999998,
+            "threshold": 0.09657905250787735
+        }
+    },
+    "198": {
+        "best f1 under pa": {
+            "f1": 0.99047619047619,
+            "precision": 0.9811320754716981,
+            "recall": 1.0,
+            "threshold": 0.20286810398101807
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9090909090909084,
+            "precision": 0.8333333333333333,
+            "recall": 0.9999999999999998,
+            "threshold": 0.20286810398101807
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999992,
+            "precision": 0.6666666666666665,
+            "recall": 0.9999999999999996,
+            "threshold": 0.20286810398101807
+        }
+    },
+    "48": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.087141036987305
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 7.087141036987305
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 7.087141036987305
+        }
+    },
+    "86": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5134140849113464
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.5134140849113464
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.5134140849113464
+        }
+    },
+    "4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2188539206981659
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2188539206981659
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.2188539206981659
+        }
+    },
+    "119": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5526403188705444
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.5526403188705444
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.5526403188705444
+        }
+    },
+    "157": {
+        "best f1 under pa": {
+            "f1": 0.9890909090909085,
+            "precision": 0.9784172661870504,
+            "recall": 1.0,
+            "threshold": 0.017153827473521233
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9473684210526311,
+            "precision": 1.0,
+            "recall": 0.9,
+            "threshold": 0.24413254857063293
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9473684210526309,
+            "precision": 0.9999999999999998,
+            "recall": 0.8999999999999998,
+            "threshold": 0.24413254857063293
+        }
+    },
+    "16": {
+        "best f1 under pa": {
+            "f1": 0.991379310344827,
+            "precision": 0.9829059829059829,
+            "recall": 1.0,
+            "threshold": 0.09794401377439499
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.09794401377439499
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999992,
+            "precision": 0.9999999999999996,
+            "recall": 0.6666666666666665,
+            "threshold": 0.17399565875530243
+        }
+    },
+    "174": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.8257562518119812
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.8257562518119812
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.8257562518119812
+        }
+    },
+    "179": {
+        "best f1 under pa": {
+            "f1": 0.8421052631578942,
+            "precision": 0.7272727272727273,
+            "recall": 1.0,
+            "threshold": 0.03129497170448303
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.39999999999999963,
+            "precision": 0.25,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03129497170448303
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.33333333333333276,
+            "precision": 0.24999999999999994,
+            "recall": 0.4999999999999998,
+            "threshold": 0.16166506707668304
+        }
+    },
+    "169": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10632836073637009
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10632836073637009
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.10632836073637009
+        }
+    },
+    "98": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1889631748199463
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.1889631748199463
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.1889631748199463
+        }
+    },
+    "85": {
+        "best f1 under pa": {
+            "f1": 0.9281045751633982,
+            "precision": 0.8658536585365854,
+            "recall": 1.0,
+            "threshold": 0.03572080284357071
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.6666666666666665,
+            "threshold": 0.30384117364883423
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8571428571428564,
+            "precision": 0.9999999999999997,
+            "recall": 0.7499999999999999,
+            "threshold": 0.30384117364883423
+        }
+    },
+    "83": {
+        "best f1 under pa": {
+            "f1": 0.9993186463774693,
+            "precision": 0.9986382206082615,
+            "recall": 1.0,
+            "threshold": 0.020905183628201485
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6999999999999994,
+            "precision": 0.5384615384615384,
+            "recall": 0.9999999999999999,
+            "threshold": 0.020905183628201485
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.2499999999999997,
+            "precision": 0.14285714285714285,
+            "recall": 0.9999999999999989,
+            "threshold": 0.020905183628201485
+        }
+    },
+    "168": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05655551701784134
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05655551701784134
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05655551701784134
+        }
+    },
+    "107": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.028698613867163658
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.028698613867163658
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.028698613867163658
+        }
+    },
+    "204": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2536708414554596
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2536708414554596
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.2536708414554596
+        }
+    },
+    "109": {
+        "best f1 under pa": {
+            "f1": 0.9620253164556958,
+            "precision": 0.926829268292683,
+            "recall": 1.0,
+            "threshold": 0.013896379619836807
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9333333333333327,
+            "precision": 0.9999999999999999,
+            "recall": 0.875,
+            "threshold": 0.09838848561048508
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9333333333333327,
+            "precision": 0.9999999999999999,
+            "recall": 0.8749999999999998,
+            "threshold": 0.09838848561048508
+        }
+    },
+    "144": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.018679168075323105
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.018679168075323105
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.018679168075323105
+        }
+    },
+    "207": {
+        "best f1 under pa": {
+            "f1": 0.9837837837837833,
+            "precision": 0.9680851063829787,
+            "recall": 1.0,
+            "threshold": 0.10875239968299866
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9142857142857137,
+            "precision": 0.8421052631578947,
+            "recall": 1.0,
+            "threshold": 0.10875239968299866
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8571428571428564,
+            "precision": 0.857142857142857,
+            "recall": 0.857142857142857,
+            "threshold": 0.19016744196414948
+        }
+    },
+    "28": {
+        "best f1 under pa": {
+            "f1": 0.9885583524027454,
+            "precision": 0.9773755656108597,
+            "recall": 1.0,
+            "threshold": 0.018723534420132637
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9382716049382711,
+            "precision": 0.8837209302325582,
+            "recall": 1.0,
+            "threshold": 0.018723534420132637
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8999999999999995,
+            "precision": 0.8571428571428571,
+            "recall": 0.9473684210526315,
+            "threshold": 0.04665224999189377
+        }
+    },
+    "68": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.07534036040306091
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.07534036040306091
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.07534036040306091
+        }
+    },
+    "22": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5007151961326599
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.5007151961326599
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.5007151961326599
+        }
+    },
+    "34": {
+        "best f1 under pa": {
+            "f1": 0.9976580796252922,
+            "precision": 0.9953271028037384,
+            "recall": 1.0,
+            "threshold": 0.05930005759000778
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9523809523809517,
+            "precision": 0.909090909090909,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05930005759000778
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8571428571428564,
+            "precision": 0.7499999999999999,
+            "recall": 0.9999999999999997,
+            "threshold": 0.05930005759000778
+        }
+    },
+    "203": {
+        "best f1 under pa": {
+            "f1": 0.9836065573770486,
+            "precision": 0.967741935483871,
+            "recall": 1.0,
+            "threshold": 0.019510140642523766
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8421052631578941,
+            "precision": 0.9411764705882353,
+            "recall": 0.7619047619047619,
+            "threshold": 0.05686657130718231
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8749999999999993,
+            "precision": 0.8749999999999998,
+            "recall": 0.8749999999999998,
+            "threshold": 0.05686657130718231
+        }
+    },
+    "143": {
+        "best f1 under pa": {
+            "f1": 0.9726775956284148,
+            "precision": 0.9468085106382979,
+            "recall": 1.0,
+            "threshold": 0.012089619413018227
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7826086956521733,
+            "precision": 0.6428571428571428,
+            "recall": 0.9999999999999998,
+            "threshold": 0.012089619413018227
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.6153846153846148,
+            "precision": 0.44444444444444436,
+            "recall": 0.9999999999999998,
+            "threshold": 0.012089619413018227
+        }
+    },
+    "192": {
+        "best f1 under pa": {
+            "f1": 0.9846153846153841,
+            "precision": 0.9696969696969697,
+            "recall": 1.0,
+            "threshold": 0.185860276222229
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8999999999999991,
+            "precision": 0.818181818181818,
+            "recall": 0.9999999999999998,
+            "threshold": 0.185860276222229
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999994,
+            "precision": 0.6666666666666665,
+            "recall": 0.9999999999999998,
+            "threshold": 0.185860276222229
+        }
+    },
+    "33": {
+        "best f1 under pa": {
+            "f1": 0.9948453608247417,
+            "precision": 0.9897435897435898,
+            "recall": 1.0,
+            "threshold": 0.021555939689278603
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9444444444444439,
+            "precision": 0.8947368421052632,
+            "recall": 1.0,
+            "threshold": 0.021555939689278603
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9090909090909084,
+            "precision": 0.9999999999999998,
+            "recall": 0.8333333333333333,
+            "threshold": 0.16584624350070953
+        }
+    },
+    "120": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.16093991696834564
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.16093991696834564
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.16093991696834564
+        }
+    },
+    "184": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0252278633415699
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0252278633415699
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0252278633415699
+        }
+    },
+    "155": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05520695447921753
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05520695447921753
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05520695447921753
+        }
+    },
+    "199": {
+        "best f1 under pa": {
+            "f1": 0.996563573883161,
+            "precision": 0.9931506849315068,
+            "recall": 1.0,
+            "threshold": 0.21596495807170868
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9629629629629624,
+            "precision": 0.9285714285714285,
+            "recall": 0.9999999999999999,
+            "threshold": 0.21596495807170868
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9090909090909084,
+            "precision": 0.8333333333333333,
+            "recall": 0.9999999999999998,
+            "threshold": 0.21596495807170868
+        }
+    },
+    "166": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.30005592107772827
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.30005592107772827
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.30005592107772827
+        }
+    },
+    "104": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05425529181957245
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.05425529181957245
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.05425529181957245
+        }
+    },
+    "158": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21427670121192932
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21427670121192932
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.21427670121192932
+        }
+    },
+    "178": {
+        "best f1 under pa": {
+            "f1": 0.8888888888888884,
+            "precision": 0.8,
+            "recall": 1.0,
+            "threshold": 0.034214284271001816
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.39999999999999963,
+            "precision": 0.24999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.034214284271001816
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.1818181818181816,
+            "precision": 0.09999999999999998,
+            "recall": 0.9999999999999989,
+            "threshold": 0.034214284271001816
+        }
+    },
+    "193": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.21911174058914185
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.21911174058914185
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.21911174058914185
+        }
+    },
+    "61": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03364299610257149
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.03364299610257149
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.03364299610257149
+        }
+    },
+    "25": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.4155353307723999
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.4155353307723999
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.4155353307723999
+        }
+    },
+    "84": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17104560136795044
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.17104560136795044
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.17104560136795044
+        }
+    },
+    "13": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0591130368411541
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.0591130368411541
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0591130368411541
+        }
+    },
+    "131": {
+        "best f1 under pa": {
+            "f1": 0.9919999999999993,
+            "precision": 0.9841269841269841,
+            "recall": 1.0,
+            "threshold": 0.01769348420202732
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9473684210526309,
+            "precision": 0.8999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.01769348420202732
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.01769348420202732
+        }
+    },
+    "202": {
+        "best f1 under pa": {
+            "f1": 0.9803921568627445,
+            "precision": 0.9615384615384616,
+            "recall": 1.0,
+            "threshold": 0.022448988631367683
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8999999999999991,
+            "precision": 0.818181818181818,
+            "recall": 0.9999999999999998,
+            "threshold": 0.022448988631367683
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999994,
+            "precision": 0.6666666666666665,
+            "recall": 0.9999999999999998,
+            "threshold": 0.022448988631367683
+        }
+    },
+    "66": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12274676561355591
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.12274676561355591
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.12274676561355591
+        }
+    },
+    "29": {
+        "best f1 under pa": {
+            "f1": 0.9773755656108591,
+            "precision": 0.9557522123893806,
+            "recall": 1.0,
+            "threshold": 0.008224803023040295
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8955223880597009,
+            "precision": 0.9090909090909091,
+            "recall": 0.8823529411764706,
+            "threshold": 0.018763592466711998
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8666666666666661,
+            "precision": 0.9285714285714285,
+            "recall": 0.8125,
+            "threshold": 0.024243922904133797
+        }
+    },
+    "146": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.01059343945235014
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.01059343945235014
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.01059343945235014
+        }
+    },
+    "5": {
+        "best f1 under pa": {
+            "f1": 0.9299363057324835,
+            "precision": 0.8690476190476191,
+            "recall": 1.0,
+            "threshold": 0.008194678463041782
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7857142857142851,
+            "precision": 0.846153846153846,
+            "recall": 0.7333333333333333,
+            "threshold": 0.015753988176584244
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.666666666666666,
+            "precision": 0.6666666666666665,
+            "recall": 0.6666666666666665,
+            "threshold": 0.015753988176584244
+        }
+    },
+    "23": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5184571146965027
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.5184571146965027
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.5184571146965027
+        }
+    },
+    "113": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06382730603218079
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06382730603218079
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06382730603218079
+        }
+    },
+    "124": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.025148596614599228
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.025148596614599228
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.025148596614599228
+        }
+    },
+    "93": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05580870434641838
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.05580870434641838
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.05580870434641838
+        }
+    },
+    "102": {
+        "best f1 under pa": {
+            "f1": 0.9895833333333327,
+            "precision": 0.979381443298969,
+            "recall": 1.0,
+            "threshold": 0.06854382157325745
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9333333333333327,
+            "precision": 0.875,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06854382157325745
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8749999999999992,
+            "precision": 0.7777777777777777,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06854382157325745
+        }
+    },
+    "47": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.26502299308776855
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.26502299308776855
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.26502299308776855
+        }
+    },
+    "62": {
+        "best f1 under pa": {
+            "f1": 0.9879518072289151,
+            "precision": 0.9761904761904762,
+            "recall": 1.0,
+            "threshold": 0.05494818091392517
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05494818091392517
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.3333333333333329,
+            "precision": 0.19999999999999996,
+            "recall": 0.9999999999999989,
+            "threshold": 0.05494818091392517
+        }
+    },
+    "105": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08282145112752914
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08282145112752914
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.08282145112752914
+        }
+    },
+    "65": {
+        "best f1 under pa": {
+            "f1": 0.990697674418604,
+            "precision": 0.9815668202764977,
+            "recall": 1.0,
+            "threshold": 0.16654756665229797
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16654756665229797
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.3333333333333329,
+            "precision": 0.19999999999999996,
+            "recall": 0.9999999999999989,
+            "threshold": 0.16654756665229797
+        }
+    },
+    "121": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.4413878917694092
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.4413878917694092
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.4413878917694092
+        }
+    },
+    "19": {
+        "best f1 under pa": {
+            "f1": 0.9361702127659569,
+            "precision": 1.0,
+            "recall": 0.88,
+            "threshold": 0.13962039351463318
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7499999999999992,
+            "precision": 0.9999999999999997,
+            "recall": 0.5999999999999999,
+            "threshold": 0.13962039351463318
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.6666666666666657,
+            "precision": 0.9999999999999989,
+            "recall": 0.4999999999999998,
+            "threshold": 0.13962039351463318
+        }
+    },
+    "54": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 8.165495872497559
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 8.165495872497559
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 8.165495872497559
+        }
+    },
+    "151": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12450389564037323
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.12450389564037323
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.12450389564037323
+        }
+    },
+    "37": {
+        "best f1 under pa": {
+            "f1": 0.9870129870129863,
+            "precision": 0.9743589743589743,
+            "recall": 1.0,
+            "threshold": 0.027769489213824272
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8936170212765953,
+            "precision": 0.8076923076923077,
+            "recall": 1.0,
+            "threshold": 0.027769489213824272
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999994,
+            "precision": 0.7272727272727272,
+            "recall": 0.8888888888888887,
+            "threshold": 0.03412337601184845
+        }
+    },
+    "185": {
+        "best f1 under pa": {
+            "f1": 0.9377777777777773,
+            "precision": 0.9952830188679245,
+            "recall": 0.8865546218487395,
+            "threshold": 0.017289379611611366
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9122807017543855,
+            "precision": 0.9629629629629629,
+            "recall": 0.8666666666666667,
+            "threshold": 0.017289379611611366
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8965517241379304,
+            "precision": 0.9285714285714285,
+            "recall": 0.8666666666666666,
+            "threshold": 0.017289379611611366
+        }
+    },
+    "152": {
+        "best f1 under pa": {
+            "f1": 0.9680365296803647,
+            "precision": 0.9380530973451328,
+            "recall": 1.0,
+            "threshold": 0.01473254058510065
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9230769230769225,
+            "precision": 0.9999999999999999,
+            "recall": 0.857142857142857,
+            "threshold": 0.30931776762008667
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9230769230769225,
+            "precision": 0.9999999999999999,
+            "recall": 0.857142857142857,
+            "threshold": 0.30931776762008667
+        }
+    },
+    "27": {
+        "best f1 under pa": {
+            "f1": 0.9673913043478255,
+            "precision": 0.9368421052631579,
+            "recall": 1.0,
+            "threshold": 0.01693865843117237
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.88235294117647,
+            "precision": 0.8333333333333334,
+            "recall": 0.9375,
+            "threshold": 0.044918403029441833
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8108108108108103,
+            "precision": 0.7142857142857143,
+            "recall": 0.9375,
+            "threshold": 0.044918403029441833
+        }
+    },
+    "12": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08465389907360077
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.08465389907360077
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.08465389907360077
+        }
+    },
+    "140": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.040123406797647476
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.040123406797647476
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.040123406797647476
+        }
+    },
+    "118": {
+        "best f1 under pa": {
+            "f1": 0.908396946564885,
+            "precision": 0.8321678321678322,
+            "recall": 1.0,
+            "threshold": 0.02611621469259262
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6153846153846148,
+            "precision": 0.9999999999999998,
+            "recall": 0.44444444444444436,
+            "threshold": 0.5796010494232178
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.666666666666666,
+            "precision": 0.9999999999999996,
+            "recall": 0.4999999999999999,
+            "threshold": 0.5796010494232178
+        }
+    },
+    "101": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.24355588853359222
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.24355588853359222
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.24355588853359222
+        }
+    },
+    "10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0763532891869545
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.0763532891869545
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.0763532891869545
+        }
+    },
+    "49": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0328465960919857
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.0328465960919857
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.0328465960919857
+        }
+    },
+    "150": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0585935153067112
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.0585935153067112
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.0585935153067112
+        }
+    },
+    "136": {
+        "best f1 under pa": {
+            "f1": 0.9922480620155033,
+            "precision": 0.9846153846153847,
+            "recall": 1.0,
+            "threshold": 0.026717334985733032
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.956521739130434,
+            "precision": 0.9166666666666665,
+            "recall": 0.9999999999999999,
+            "threshold": 0.026717334985733032
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9090909090909084,
+            "precision": 0.8333333333333333,
+            "recall": 0.9999999999999998,
+            "threshold": 0.026717334985733032
+        }
+    },
+    "196": {
+        "best f1 under pa": {
+            "f1": 0.9743589743589738,
+            "precision": 0.95,
+            "recall": 1.0,
+            "threshold": 0.2189573347568512
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.6666666666666665,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2189573347568512
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.666666666666666,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999996,
+            "threshold": 0.2189573347568512
+        }
+    },
+    "180": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03424915298819542
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03424915298819542
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03424915298819542
+        }
+    },
+    "45": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.018198996782302856
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.018198996782302856
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.018198996782302856
+        }
+    },
+    "99": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.42269548773765564
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.42269548773765564
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.42269548773765564
+        }
+    },
+    "167": {
+        "best f1 under pa": {
+            "f1": 0.995515695067264,
+            "precision": 0.9910714285714286,
+            "recall": 1.0,
+            "threshold": 0.02423982508480549
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9583333333333328,
+            "precision": 0.92,
+            "recall": 1.0,
+            "threshold": 0.02423982508480549
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9411764705882346,
+            "precision": 0.9999999999999998,
+            "recall": 0.8888888888888887,
+            "threshold": 0.16925007104873657
+        }
+    },
+    "103": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06836669892072678
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06836669892072678
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06836669892072678
+        }
+    },
+    "125": {
+        "best f1 under pa": {
+            "f1": 0.9554655870445339,
+            "precision": 0.9147286821705426,
+            "recall": 1.0,
+            "threshold": 0.028461884707212448
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7499999999999993,
+            "precision": 0.6666666666666666,
+            "recall": 0.857142857142857,
+            "threshold": 0.04581307992339134
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.6666666666666661,
+            "precision": 0.9999999999999997,
+            "recall": 0.49999999999999994,
+            "threshold": 0.1538451910018921
+        }
+    },
+    "163": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.4164600670337677
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.4164600670337677
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.4164600670337677
+        }
+    },
+    "80": {
+        "best f1 under pa": {
+            "f1": 0.988049713193116,
+            "precision": 0.9995164410058027,
+            "recall": 0.9768431001890359,
+            "threshold": 0.2580629885196686
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888884,
+            "precision": 0.9523809523809523,
+            "recall": 0.8333333333333334,
+            "threshold": 0.2580629885196686
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7692307692307686,
+            "precision": 0.8333333333333333,
+            "recall": 0.7142857142857142,
+            "threshold": 0.2580629885196686
+        }
+    },
+    "60": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.085150718688965
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 7.085150718688965
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 7.085150718688965
+        }
+    },
+    "182": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.33009830117225647
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.33009830117225647
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.33009830117225647
+        }
+    },
+    "128": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03777684271335602
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03777684271335602
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.03777684271335602
+        }
+    },
+    "133": {
+        "best f1 under pa": {
+            "f1": 0.9937888198757758,
+            "precision": 0.9876543209876543,
+            "recall": 1.0,
+            "threshold": 0.00042575207771733403
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.950819672131147,
+            "precision": 0.90625,
+            "recall": 1.0,
+            "threshold": 0.00042575207771733403
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8965517241379304,
+            "precision": 0.8125,
+            "recall": 0.9999999999999999,
+            "threshold": 0.00042575207771733403
+        }
+    },
+    "17": {
+        "best f1 under pa": {
+            "f1": 0.9949999999999994,
+            "precision": 0.9900497512437811,
+            "recall": 1.0,
+            "threshold": 0.006708914879709482
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9230769230769225,
+            "precision": 0.857142857142857,
+            "recall": 0.9999999999999999,
+            "threshold": 0.006708914879709482
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.8571428571428564,
+            "precision": 0.9999999999999997,
+            "recall": 0.7499999999999999,
+            "threshold": 0.02783123031258583
+        }
+    },
+    "173": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06383030116558075
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06383030116558075
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.06383030116558075
+        }
+    },
+    "78": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.9490930438041687
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.9490930438041687
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.9490930438041687
+        }
+    },
+    "106": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0941978320479393
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0941978320479393
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0941978320479393
+        }
+    },
+    "171": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.02516276203095913
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.02516276203095913
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.02516276203095913
+        }
+    },
+    "95": {
+        "best f1 under pa": {
+            "f1": 0.9973474801061002,
+            "precision": 0.9947089947089947,
+            "recall": 1.0,
+            "threshold": 0.08814322203397751
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9777777777777772,
+            "precision": 0.9565217391304348,
+            "recall": 1.0,
+            "threshold": 0.08814322203397751
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9523809523809517,
+            "precision": 0.909090909090909,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08814322203397751
+        }
+    },
+    "135": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.020332733169198036
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.020332733169198036
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.020332733169198036
+        }
+    },
+    "30": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03955619037151337
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03955619037151337
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.03955619037151337
+        }
+    },
+    "165": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2757977247238159
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.2757977247238159
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.2757977247238159
+        }
+    },
+    "69": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.11632465571165085
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.11632465571165085
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.11632465571165085
+        }
+    },
+    "194": {
+        "best f1 under pa": {
+            "f1": 0.9963636363636358,
+            "precision": 0.9927536231884058,
+            "recall": 1.0,
+            "threshold": 0.07158510386943817
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8749999999999992,
+            "precision": 0.7777777777777777,
+            "recall": 0.9999999999999999,
+            "threshold": 0.07158510386943817
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.666666666666666,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999996,
+            "threshold": 0.07158510386943817
+        }
+    },
+    "89": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.07730825990438461
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999996,
+            "recall": 0.9999999999999996,
+            "threshold": 0.07730825990438461
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999983,
+            "precision": 0.9999999999999989,
+            "recall": 0.9999999999999989,
+            "threshold": 0.07730825990438461
+        }
+    },
+    "209": {
+        "best f1 under pa": {
+            "f1": 0.9918845807033357,
+            "precision": 0.9838998211091234,
+            "recall": 1.0,
+            "threshold": 0.03260957449674606
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7857142857142851,
+            "precision": 0.9166666666666665,
+            "recall": 0.6875,
+            "threshold": 0.17141251266002655
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.7999999999999993,
+            "precision": 0.7999999999999998,
+            "recall": 0.7999999999999998,
+            "threshold": 0.17141251266002655
+        }
+    },
+    "191": {
+        "best f1 under pa": {
+            "f1": 0.8431372549019602,
+            "precision": 0.8269230769230769,
+            "recall": 0.86,
+            "threshold": 0.21937775611877441
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.521739130434782,
+            "precision": 0.39999999999999997,
+            "recall": 0.7499999999999999,
+            "threshold": 0.21937775611877441
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.39999999999999947,
+            "precision": 0.33333333333333326,
+            "recall": 0.4999999999999999,
+            "threshold": 0.28629064559936523
+        }
+    },
+    "110": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.054799411445856094
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.054799411445856094
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.054799411445856094
+        }
+    },
+    "67": {
+        "best f1 under pa": {
+            "f1": 0.9113924050632906,
+            "precision": 0.8372093023255814,
+            "recall": 1.0,
+            "threshold": 0.12648290395736694
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6153846153846148,
+            "precision": 0.9999999999999998,
+            "recall": 0.44444444444444436,
+            "threshold": 0.7490866780281067
+        },
+        "event-based f1 under pa with mode squeeze": {
+            "f1": 0.666666666666666,
+            "precision": 0.9999999999999996,
+            "recall": 0.4999999999999999,
+            "threshold": 0.7490866780281067
+        }
+    }
+}

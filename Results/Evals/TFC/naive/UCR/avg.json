@@ -1,0 +1,12 @@
+{
+    "best f1 under pa": {
+        "f1": 0.899551700027112,
+        "precision": 0.8622483371085806,
+        "recall": 1.0
+    },
+    "event-based f1 under pa with mode log": {
+        "f1": 0.6288987611559642,
+        "precision": 0.5798823398695717,
+        "recall": 0.9999999999999999
+    }
+}

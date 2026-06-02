@@ -1,0 +1,2816 @@
+{
+    "tilt12744mtable": {
+        "best f1 under pa": {
+            "f1": 0.06541464443975516,
+            "precision": 0.03381326352530541,
+            "recall": 1.0,
+            "threshold": 2.5942375941667706e-05
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0011276499774469995,
+            "precision": 0.0005641430666817105,
+            "recall": 0.9999999999999998,
+            "threshold": 2.5942375941667706e-05
+        }
+    },
+    "DISTORTEDInternalBleeding20": {
+        "best f1 under pa": {
+            "f1": 0.9929078014184392,
+            "precision": 0.9859154929577465,
+            "recall": 1.0,
+            "threshold": 0.12066096812486649
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7272727272727267,
+            "precision": 0.5714285714285714,
+            "recall": 0.9999999999999998,
+            "threshold": 0.12066096812486649
+        }
+    },
+    "DISTORTEDECG4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5132588148117065
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.5132588148117065
+        }
+    },
+    "DISTORTEDInternalBleeding10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.8325319290161133
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.8325319290161133
+        }
+    },
+    "park3m": {
+        "best f1 under pa": {
+            "f1": 0.9018264840182644,
+            "precision": 0.8212058212058212,
+            "recall": 1.0,
+            "threshold": 0.009327488951385021
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.10416666666666655,
+            "precision": 0.054945054945054944,
+            "recall": 0.9999999999999998,
+            "threshold": 0.009327488951385021
+        }
+    },
+    "taichidbS0715Master": {
+        "best f1 under pa": {
+            "f1": 0.18495684340320573,
+            "precision": 0.10190217391304347,
+            "recall": 1.0,
+            "threshold": 0.00398936215788126
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.006015037593984956,
+            "precision": 0.0030165912518853697,
+            "recall": 0.9999999999999998,
+            "threshold": 0.00398936215788126
+        }
+    },
+    "DISTORTEDapneaecg": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3433235287666321
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3433235287666321
+        }
+    },
+    "DISTORTEDGP711MarkerLFM5z2": {
+        "best f1 under pa": {
+            "f1": 0.8637110016420356,
+            "precision": 0.7601156069364162,
+            "recall": 1.0,
+            "threshold": 0.040070049464702606
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.10752688172042998,
+            "precision": 0.056818181818181816,
+            "recall": 0.9999999999999998,
+            "threshold": 0.040070049464702606
+        }
+    },
+    "DISTORTEDTkeepSecondMARS": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.9746413230895996
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 1.9746413230895996
+        }
+    },
+    "DISTORTEDresperation4": {
+        "best f1 under pa": {
+            "f1": 0.4657534246575338,
+            "precision": 0.30357142857142855,
+            "recall": 1.0,
+            "threshold": 0.10428107529878616
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.048780487804878,
+            "precision": 0.025,
+            "recall": 0.9999999999999997,
+            "threshold": 0.10428107529878616
+        }
+    },
+    "Fantasia": {
+        "best f1 under pa": {
+            "f1": 0.9971509971509966,
+            "precision": 0.9943181818181818,
+            "recall": 1.0,
+            "threshold": 0.016461512073874474
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8333333333333327,
+            "precision": 0.7142857142857142,
+            "recall": 0.9999999999999998,
+            "threshold": 0.016461512073874474
+        }
+    },
+    "tiltAPB1": {
+        "best f1 under pa": {
+            "f1": 0.9873417721518981,
+            "precision": 0.975,
+            "recall": 1.0,
+            "threshold": 0.018443647772073746
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7272727272727267,
+            "precision": 0.5714285714285714,
+            "recall": 0.9999999999999998,
+            "threshold": 0.018443647772073746
+        }
+    },
+    "CHARISten": {
+        "best f1 under pa": {
+            "f1": 0.9322033898305079,
+            "precision": 0.873015873015873,
+            "recall": 1.0,
+            "threshold": 0.24230967462062836
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.33333333333333304,
+            "precision": 0.2,
+            "recall": 0.9999999999999998,
+            "threshold": 0.24230967462062836
+        }
+    },
+    "DISTORTEDCIMIS44AirTemperature5": {
+        "best f1 under pa": {
+            "f1": 0.9949238578680197,
+            "precision": 0.98989898989899,
+            "recall": 1.0,
+            "threshold": 0.24922657012939453
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.24922657012939453
+        }
+    },
+    "ECG4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.11025726050138474
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.11025726050138474
+        }
+    },
+    "DISTORTED1sddb40": {
+        "best f1 under pa": {
+            "f1": 0.7817969661610263,
+            "precision": 0.6417624521072797,
+            "recall": 1.0,
+            "threshold": 0.0007265660678967834
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.026041666666666637,
+            "precision": 0.013192612137203167,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0007265660678967834
+        }
+    },
+    "DISTORTEDTkeepThirdMARS": {
+        "best f1 under pa": {
+            "f1": 0.8314606741573028,
+            "precision": 0.7115384615384616,
+            "recall": 1.0,
+            "threshold": 0.10436324030160904
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.11764705882352929,
+            "precision": 0.0625,
+            "recall": 0.9999999999999998,
+            "threshold": 0.10436324030160904
+        }
+    },
+    "Lab2Cmac011215EPG2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2994733452796936
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2994733452796936
+        }
+    },
+    "ECG1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5188918113708496
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.5188918113708496
+        }
+    },
+    "DISTORTEDTkeepFifthMARS": {
+        "best f1 under pa": {
+            "f1": 0.6447368421052627,
+            "precision": 0.47572815533980584,
+            "recall": 1.0,
+            "threshold": 0.04090496897697449
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.04705882352941171,
+            "precision": 0.024096385542168676,
+            "recall": 0.9999999999999998,
+            "threshold": 0.04090496897697449
+        }
+    },
+    "DISTORTEDtiltAPB2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.0830821990966797
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.0830821990966797
+        }
+    },
+    "DISTORTEDapneaecg3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.452394962310791
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.452394962310791
+        }
+    },
+    "NOISECIMIS44AirTemperature4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3763563632965088
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3763563632965088
+        }
+    },
+    "InternalBleeding17": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 10.056703567504883
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 10.056703567504883
+        }
+    },
+    "NOISEGP711MarkerLFM5z3": {
+        "best f1 under pa": {
+            "f1": 0.9047619047619042,
+            "precision": 0.8260869565217391,
+            "recall": 1.0,
+            "threshold": 0.11873985081911087
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.2857142857142854,
+            "precision": 0.16666666666666666,
+            "recall": 0.9999999999999998,
+            "threshold": 0.11873985081911087
+        }
+    },
+    "DISTORTEDtiltAPB1": {
+        "best f1 under pa": {
+            "f1": 0.7499999999999994,
+            "precision": 0.6,
+            "recall": 1.0,
+            "threshold": 0.03182980790734291
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.09302325581395338,
+            "precision": 0.04878048780487805,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03182980790734291
+        }
+    },
+    "DISTORTEDMesoplodonDensirostris": {
+        "best f1 under pa": {
+            "f1": 0.9882352941176464,
+            "precision": 0.9767441860465116,
+            "recall": 1.0,
+            "threshold": 0.24791908264160156
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6153846153846148,
+            "precision": 0.44444444444444436,
+            "recall": 0.9999999999999998,
+            "threshold": 0.24791908264160156
+        }
+    },
+    "GP711MarkerLFM5z5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 3.8045902252197266
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 3.8045902252197266
+        }
+    },
+    "DISTORTED2sddb40": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0399569496512413
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0399569496512413
+        }
+    },
+    "Italianpowerdemand": {
+        "best f1 under pa": {
+            "f1": 0.7628865979381438,
+            "precision": 0.6166666666666667,
+            "recall": 1.0,
+            "threshold": 0.08844590932130814
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.11538461538461527,
+            "precision": 0.061224489795918366,
+            "recall": 0.9999999999999997,
+            "threshold": 0.08844590932130814
+        }
+    },
+    "NOISEMesoplodonDensirostris": {
+        "best f1 under pa": {
+            "f1": 0.9813084112149527,
+            "precision": 0.963302752293578,
+            "recall": 1.0,
+            "threshold": 0.43760430812835693
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.4999999999999995,
+            "precision": 0.33333333333333326,
+            "recall": 0.9999999999999998,
+            "threshold": 0.43760430812835693
+        }
+    },
+    "resperation3": {
+        "best f1 under pa": {
+            "f1": 0.0020436786215187316,
+            "precision": 0.0010228845343869713,
+            "recall": 1.0,
+            "threshold": 5.9384525229688734e-05
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.00012044806680852759,
+            "precision": 6.0227660556905105e-05,
+            "recall": 0.9999999999999997,
+            "threshold": 5.9384525229688734e-05
+        }
+    },
+    "DISTORTEDapneaecg2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.278857946395874
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.278857946395874
+        }
+    },
+    "DISTORTED3sddb40": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22649334371089935
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.22649334371089935
+        }
+    },
+    "DISTORTEDgait1": {
+        "best f1 under pa": {
+            "f1": 0.9433962264150939,
+            "precision": 0.8928571428571429,
+            "recall": 1.0,
+            "threshold": 0.09823667258024216
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.1923076923076921,
+            "precision": 0.10638297872340426,
+            "recall": 0.9999999999999998,
+            "threshold": 0.09823667258024216
+        }
+    },
+    "DISTORTEDpark3m": {
+        "best f1 under pa": {
+            "f1": 0.9495192307692302,
+            "precision": 0.9038901601830663,
+            "recall": 1.0,
+            "threshold": 0.040748126804828644
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.1923076923076921,
+            "precision": 0.10638297872340426,
+            "recall": 0.9999999999999998,
+            "threshold": 0.040748126804828644
+        }
+    },
+    "DISTORTEDinsectEPG1": {
+        "best f1 under pa": {
+            "f1": 0.7655502392344492,
+            "precision": 0.6201550387596899,
+            "recall": 1.0,
+            "threshold": 0.046003326773643494
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.1403508771929823,
+            "precision": 0.07547169811320754,
+            "recall": 0.9999999999999998,
+            "threshold": 0.046003326773643494
+        }
+    },
+    "DISTORTEDInternalBleeding19": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.0450105667114258
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 1.0450105667114258
+        }
+    },
+    "tiltAPB2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.5925816297531128
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 1.5925816297531128
+        }
+    },
+    "DISTORTEDPowerDemand1": {
+        "best f1 under pa": {
+            "f1": 0.9290012033694338,
+            "precision": 0.8674157303370786,
+            "recall": 1.0,
+            "threshold": 0.08275239169597626
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.14492753623188392,
+            "precision": 0.078125,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08275239169597626
+        }
+    },
+    "DISTORTEDInternalBleeding6": {
+        "best f1 under pa": {
+            "f1": 0.7945736434108522,
+            "precision": 0.6591639871382636,
+            "recall": 1.0,
+            "threshold": 0.040598515421152115
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.07017543859649115,
+            "precision": 0.03636363636363636,
+            "recall": 0.9999999999999998,
+            "threshold": 0.040598515421152115
+        }
+    },
+    "DISTORTEDLab2Cmac011215EPG6": {
+        "best f1 under pa": {
+            "f1": 0.42456406368460925,
+            "precision": 0.2694898941289702,
+            "recall": 1.0,
+            "threshold": 0.021286586299538612
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.013003901170351091,
+            "precision": 0.006544502617801047,
+            "recall": 0.9999999999999998,
+            "threshold": 0.021286586299538612
+        }
+    },
+    "DISTORTEDresperation10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.28266555070877075
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.28266555070877075
+        }
+    },
+    "DISTORTEDECG3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13390710949897766
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.13390710949897766
+        }
+    },
+    "DISTORTEDCIMIS44AirTemperature1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5339078903198242
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.5339078903198242
+        }
+    },
+    "3sddb40": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.36285215616226196
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.36285215616226196
+        }
+    },
+    "InternalBleeding9": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.04159941524267197
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.04159941524267197
+        }
+    },
+    "gaitHunt2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.40797606110572815
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.40797606110572815
+        }
+    },
+    "DISTORTEDs20101m": {
+        "best f1 under pa": {
+            "f1": 0.9803921568627445,
+            "precision": 0.9615384615384616,
+            "recall": 1.0,
+            "threshold": 0.08330944925546646
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5714285714285708,
+            "precision": 0.3999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08330944925546646
+        }
+    },
+    "InternalBleeding18": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 4.26226282119751
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 4.26226282119751
+        }
+    },
+    "weallwalk": {
+        "best f1 under pa": {
+            "f1": 0.6557377049180323,
+            "precision": 0.4878048780487805,
+            "recall": 1.0,
+            "threshold": 0.014282873831689358
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.08695652173913035,
+            "precision": 0.045454545454545456,
+            "recall": 0.9999999999999998,
+            "threshold": 0.014282873831689358
+        }
+    },
+    "PowerDemand1": {
+        "best f1 under pa": {
+            "f1": 0.8966318234610912,
+            "precision": 0.8126315789473684,
+            "recall": 1.0,
+            "threshold": 0.07114731520414352
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.10101010101010091,
+            "precision": 0.05319148936170213,
+            "recall": 0.9999999999999998,
+            "threshold": 0.07114731520414352
+        }
+    },
+    "DISTORTEDtiltAPB3": {
+        "best f1 under pa": {
+            "f1": 0.7082630691399658,
+            "precision": 0.5483028720626631,
+            "recall": 1.0,
+            "threshold": 0.029668636620044708
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.028089887640449406,
+            "precision": 0.014245014245014245,
+            "recall": 0.9999999999999998,
+            "threshold": 0.029668636620044708
+        }
+    },
+    "gaitHunt3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5072019100189209
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.5072019100189209
+        }
+    },
+    "DISTORTEDTkeepFirstMARS": {
+        "best f1 under pa": {
+            "f1": 0.6770833333333328,
+            "precision": 0.5118110236220472,
+            "recall": 1.0,
+            "threshold": 0.09505070000886917
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.08823529411764698,
+            "precision": 0.046153846153846156,
+            "recall": 0.9999999999999997,
+            "threshold": 0.09505070000886917
+        }
+    },
+    "gait2": {
+        "best f1 under pa": {
+            "f1": 0.9943181818181813,
+            "precision": 0.9887005649717514,
+            "recall": 1.0,
+            "threshold": 0.07053393870592117
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7142857142857136,
+            "precision": 0.5555555555555555,
+            "recall": 0.9999999999999998,
+            "threshold": 0.07053393870592117
+        }
+    },
+    "resperation4": {
+        "best f1 under pa": {
+            "f1": 0.5513513513513508,
+            "precision": 0.3805970149253731,
+            "recall": 1.0,
+            "threshold": 0.0034925846848636866
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.06741573033707858,
+            "precision": 0.03488372093023256,
+            "recall": 0.9999999999999997,
+            "threshold": 0.0034925846848636866
+        }
+    },
+    "Lab2Cmac011215EPG5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.291720986366272
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.291720986366272
+        }
+    },
+    "Lab2Cmac011215EPG6": {
+        "best f1 under pa": {
+            "f1": 0.2684563758389259,
+            "precision": 0.15503875968992248,
+            "recall": 1.0,
+            "threshold": 0.014394022524356842
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.006510416666666659,
+            "precision": 0.0032658393207054214,
+            "recall": 0.9999999999999998,
+            "threshold": 0.014394022524356842
+        }
+    },
+    "STAFFIIIDatabase": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1825011819601059
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1825011819601059
+        }
+    },
+    "CIMIS44AirTemperature4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.7248659729957581
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.7248659729957581
+        }
+    },
+    "PowerDemand4": {
+        "best f1 under pa": {
+            "f1": 0.9838709677419348,
+            "precision": 0.9682539682539683,
+            "recall": 1.0,
+            "threshold": 0.050897836685180664
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.050897836685180664
+        }
+    },
+    "insectEPG3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.1376255303621292
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1376255303621292
+        }
+    },
+    "DISTORTEDLab2Cmac011215EPG4": {
+        "best f1 under pa": {
+            "f1": 0.9473684210526311,
+            "precision": 0.9,
+            "recall": 1.0,
+            "threshold": 0.08823183178901672
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.2857142857142854,
+            "precision": 0.16666666666666666,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08823183178901672
+        }
+    },
+    "TkeepThirdMARS": {
+        "best f1 under pa": {
+            "f1": 0.9426751592356682,
+            "precision": 0.891566265060241,
+            "recall": 1.0,
+            "threshold": 0.15602095425128937
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.30769230769230743,
+            "precision": 0.18181818181818182,
+            "recall": 0.9999999999999998,
+            "threshold": 0.15602095425128937
+        }
+    },
+    "sel840mECG1": {
+        "best f1 under pa": {
+            "f1": 0.9940828402366858,
+            "precision": 0.9882352941176471,
+            "recall": 1.0,
+            "threshold": 0.6033688187599182
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.6033688187599182
+        }
+    },
+    "DISTORTEDECG2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3356538712978363
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3356538712978363
+        }
+    },
+    "DISTORTEDInternalBleeding14": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 6.71035099029541
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 6.71035099029541
+        }
+    },
+    "apneaecg3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5284793972969055
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.5284793972969055
+        }
+    },
+    "DISTORTEDsel840mECG2": {
+        "best f1 under pa": {
+            "f1": 0.9710982658959532,
+            "precision": 0.9438202247191011,
+            "recall": 1.0,
+            "threshold": 0.03671696409583092
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.2857142857142854,
+            "precision": 0.16666666666666666,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03671696409583092
+        }
+    },
+    "DISTORTEDInternalBleeding15": {
+        "best f1 under pa": {
+            "f1": 0.9503239740820729,
+            "precision": 0.9053497942386831,
+            "recall": 1.0,
+            "threshold": 0.06235063076019287
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.258064516129032,
+            "precision": 0.14814814814814814,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06235063076019287
+        }
+    },
+    "DISTORTEDLab2Cmac011215EPG3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.6584898233413696
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.6584898233413696
+        }
+    },
+    "DISTORTEDWalkingAceleration1": {
+        "best f1 under pa": {
+            "f1": 0.9689655172413788,
+            "precision": 0.939799331103679,
+            "recall": 1.0,
+            "threshold": 0.1336851865053177
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.35714285714285676,
+            "precision": 0.21739130434782608,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1336851865053177
+        }
+    },
+    "insectEPG4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2990754544734955
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2990754544734955
+        }
+    },
+    "DISTORTEDgait3": {
+        "best f1 under pa": {
+            "f1": 0.9885931558935355,
+            "precision": 0.9774436090225563,
+            "recall": 1.0,
+            "threshold": 0.18062789738178253
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.39999999999999963,
+            "precision": 0.25,
+            "recall": 0.9999999999999998,
+            "threshold": 0.18062789738178253
+        }
+    },
+    "CIMIS44AirTemperature5": {
+        "best f1 under pa": {
+            "f1": 0.9949238578680197,
+            "precision": 0.98989898989899,
+            "recall": 1.0,
+            "threshold": 0.20797990262508392
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.20797990262508392
+        }
+    },
+    "InternalBleeding6": {
+        "best f1 under pa": {
+            "f1": 0.6083086053412459,
+            "precision": 0.43710021321961623,
+            "recall": 1.0,
+            "threshold": 0.013014575466513634
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.029411764705882318,
+            "precision": 0.014925373134328358,
+            "recall": 0.9999999999999998,
+            "threshold": 0.013014575466513634
+        }
+    },
+    "NOISEInternalBleeding16": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5871731638908386
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.5871731638908386
+        }
+    },
+    "resperation9": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 17.074377059936523
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 17.074377059936523
+        }
+    },
+    "mit14046longtermecg": {
+        "best f1 under pa": {
+            "f1": 0.5807814149947197,
+            "precision": 0.40922619047619047,
+            "recall": 1.0,
+            "threshold": 0.01912642829120159
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.012437810945273617,
+            "precision": 0.006257822277847309,
+            "recall": 0.9999999999999998,
+            "threshold": 0.01912642829120159
+        }
+    },
+    "DISTORTEDInternalBleeding8": {
+        "best f1 under pa": {
+            "f1": 0.996865203761755,
+            "precision": 0.99375,
+            "recall": 1.0,
+            "threshold": 0.05793939158320427
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05793939158320427
+        }
+    },
+    "sddb49": {
+        "best f1 under pa": {
+            "f1": 0.993377483443708,
+            "precision": 0.9868421052631579,
+            "recall": 1.0,
+            "threshold": 0.007738745305687189
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7142857142857136,
+            "precision": 0.5555555555555555,
+            "recall": 0.9999999999999998,
+            "threshold": 0.007738745305687189
+        }
+    },
+    "DISTORTEDs20101mML2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.13660287857055664
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.13660287857055664
+        }
+    },
+    "InternalBleeding5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17686624825000763
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.17686624825000763
+        }
+    },
+    "DISTORTEDgait2": {
+        "best f1 under pa": {
+            "f1": 0.9536784741144408,
+            "precision": 0.9114583333333334,
+            "recall": 1.0,
+            "threshold": 0.13035133481025696
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.22727272727272702,
+            "precision": 0.1282051282051282,
+            "recall": 0.9999999999999998,
+            "threshold": 0.13035133481025696
+        }
+    },
+    "resperation11": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 15.39823055267334
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 15.39823055267334
+        }
+    },
+    "DISTORTEDLab2Cmac011215EPG1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.9575145244598389
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.9575145244598389
+        }
+    },
+    "BIDMC1": {
+        "best f1 under pa": {
+            "f1": 0.9920634920634915,
+            "precision": 0.984251968503937,
+            "recall": 1.0,
+            "threshold": 0.022436201572418213
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7142857142857136,
+            "precision": 0.5555555555555555,
+            "recall": 0.9999999999999998,
+            "threshold": 0.022436201572418213
+        }
+    },
+    "DISTORTEDinsectEPG4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.41400283575057983
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.41400283575057983
+        }
+    },
+    "gait3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.20756389200687408
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.20756389200687408
+        }
+    },
+    "PowerDemand3": {
+        "best f1 under pa": {
+            "f1": 0.8872727272727268,
+            "precision": 0.7973856209150327,
+            "recall": 1.0,
+            "threshold": 0.018718453124165535
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.2051282051282049,
+            "precision": 0.11428571428571428,
+            "recall": 0.9999999999999998,
+            "threshold": 0.018718453124165535
+        }
+    },
+    "DISTORTEDInternalBleeding16": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.218722343444824
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 7.218722343444824
+        }
+    },
+    "insectEPG1": {
+        "best f1 under pa": {
+            "f1": 0.7999999999999995,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "threshold": 0.050072409212589264
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.16666666666666652,
+            "precision": 0.09090909090909091,
+            "recall": 0.9999999999999998,
+            "threshold": 0.050072409212589264
+        }
+    },
+    "InternalBleeding19": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 3.467287302017212
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 3.467287302017212
+        }
+    },
+    "DISTORTEDInternalBleeding18": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.5086113214492798
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.5086113214492798
+        }
+    },
+    "resperation1": {
+        "best f1 under pa": {
+            "f1": 0.985365853658536,
+            "precision": 0.9711538461538461,
+            "recall": 1.0,
+            "threshold": 0.01021991390734911
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5714285714285708,
+            "precision": 0.3999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.01021991390734911
+        }
+    },
+    "DISTORTEDECG1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5950800180435181
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.5950800180435181
+        }
+    },
+    "DISTORTEDgaitHunt2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.31657499074935913
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.31657499074935913
+        }
+    },
+    "DISTORTEDPowerDemand3": {
+        "best f1 under pa": {
+            "f1": 0.8808664259927792,
+            "precision": 0.7870967741935484,
+            "recall": 1.0,
+            "threshold": 0.01843825727701187
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.195121951219512,
+            "precision": 0.10810810810810811,
+            "recall": 0.9999999999999998,
+            "threshold": 0.01843825727701187
+        }
+    },
+    "GP711MarkerLFM5z3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.4139786958694458
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.4139786958694458
+        }
+    },
+    "Lab2Cmac011215EPG1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.2736107110977173
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.2736107110977173
+        }
+    },
+    "apneaecg4": {
+        "best f1 under pa": {
+            "f1": 0.06124948958758669,
+            "precision": 0.03159224936815501,
+            "recall": 1.0,
+            "threshold": 0.0006749880267307162
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0017368649587494556,
+            "precision": 0.000869187309865276,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0006749880267307162
+        }
+    },
+    "DISTORTEDresperation2": {
+        "best f1 under pa": {
+            "f1": 0.8571428571428567,
+            "precision": 0.75,
+            "recall": 1.0,
+            "threshold": 0.1850518137216568
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.260869565217391,
+            "precision": 0.15,
+            "recall": 0.9999999999999997,
+            "threshold": 0.1850518137216568
+        }
+    },
+    "DISTORTEDinsectEPG5": {
+        "best f1 under pa": {
+            "f1": 0.9807692307692302,
+            "precision": 0.9622641509433962,
+            "recall": 1.0,
+            "threshold": 0.18041126430034637
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7499999999999992,
+            "precision": 0.5999999999999999,
+            "recall": 0.9999999999999997,
+            "threshold": 0.18041126430034637
+        }
+    },
+    "ltstdbs30791ES": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.05418934300541878
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05418934300541878
+        }
+    },
+    "Lab2Cmac011215EPG3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.843948483467102
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.843948483467102
+        }
+    },
+    "insectEPG2": {
+        "best f1 under pa": {
+            "f1": 0.88235294117647,
+            "precision": 0.7894736842105263,
+            "recall": 1.0,
+            "threshold": 0.07261374592781067
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.2307692307692305,
+            "precision": 0.13043478260869565,
+            "recall": 0.9999999999999997,
+            "threshold": 0.07261374592781067
+        }
+    },
+    "NOISELab2Cmac011215EPG4": {
+        "best f1 under pa": {
+            "f1": 0.812641083521444,
+            "precision": 0.6844106463878327,
+            "recall": 1.0,
+            "threshold": 0.06427282094955444
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.08791208791208782,
+            "precision": 0.04597701149425287,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06427282094955444
+        }
+    },
+    "DISTORTEDLab2Cmac011215EPG2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.334089457988739
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.334089457988739
+        }
+    },
+    "ltstdbs30791AI": {
+        "best f1 under pa": {
+            "f1": 0.9596928982725523,
+            "precision": 0.922509225092251,
+            "recall": 1.0,
+            "threshold": 0.06307851523160934
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.32258064516129004,
+            "precision": 0.19230769230769232,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06307851523160934
+        }
+    },
+    "s20101m": {
+        "best f1 under pa": {
+            "f1": 0.9868421052631573,
+            "precision": 0.974025974025974,
+            "recall": 1.0,
+            "threshold": 0.11013299971818924
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.11013299971818924
+        }
+    },
+    "DISTORTEDinsectEPG3": {
+        "best f1 under pa": {
+            "f1": 0.99502487562189,
+            "precision": 0.9900990099009901,
+            "recall": 1.0,
+            "threshold": 0.16154344379901886
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.16154344379901886
+        }
+    },
+    "NOISE1sddb40": {
+        "best f1 under pa": {
+            "f1": 0.8220858895705516,
+            "precision": 0.6979166666666666,
+            "recall": 1.0,
+            "threshold": 0.0055194636806845665
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0333333333333333,
+            "precision": 0.01694915254237288,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0055194636806845665
+        }
+    },
+    "ECG3": {
+        "best f1 under pa": {
+            "f1": 0.993377483443708,
+            "precision": 0.9868421052631579,
+            "recall": 1.0,
+            "threshold": 0.0767315998673439
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.6666666666666665,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0767315998673439
+        }
+    },
+    "NOISEgait3": {
+        "best f1 under pa": {
+            "f1": 0.9863429438543242,
+            "precision": 0.9730538922155688,
+            "recall": 1.0,
+            "threshold": 0.26524120569229126
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.35714285714285676,
+            "precision": 0.21739130434782608,
+            "recall": 0.9999999999999998,
+            "threshold": 0.26524120569229126
+        }
+    },
+    "DISTORTEDapneaecg4": {
+        "best f1 under pa": {
+            "f1": 0.12087026591458488,
+            "precision": 0.06432246998284734,
+            "recall": 1.0,
+            "threshold": 0.001053160522133112
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0036529680365296763,
+            "precision": 0.0018298261665141812,
+            "recall": 0.9999999999999998,
+            "threshold": 0.001053160522133112
+        }
+    },
+    "PowerDemand2": {
+        "best f1 under pa": {
+            "f1": 0.9927360774818397,
+            "precision": 0.9855769230769231,
+            "recall": 1.0,
+            "threshold": 0.03846948221325874
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6249999999999994,
+            "precision": 0.4545454545454545,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03846948221325874
+        }
+    },
+    "InternalBleeding15": {
+        "best f1 under pa": {
+            "f1": 0.7142857142857137,
+            "precision": 0.5555555555555556,
+            "recall": 1.0,
+            "threshold": 0.010249038226902485
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.043478260869565175,
+            "precision": 0.022222222222222223,
+            "recall": 0.9999999999999998,
+            "threshold": 0.010249038226902485
+        }
+    },
+    "DISTORTEDCIMIS44AirTemperature3": {
+        "best f1 under pa": {
+            "f1": 0.9736842105263153,
+            "precision": 0.9487179487179487,
+            "recall": 1.0,
+            "threshold": 0.09969708323478699
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5999999999999993,
+            "precision": 0.4285714285714285,
+            "recall": 0.9999999999999997,
+            "threshold": 0.09969708323478699
+        }
+    },
+    "NOISETkeepThirdMARS": {
+        "best f1 under pa": {
+            "f1": 0.9548387096774187,
+            "precision": 0.9135802469135802,
+            "recall": 1.0,
+            "threshold": 0.20621022582054138
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.3636363636363633,
+            "precision": 0.2222222222222222,
+            "recall": 0.9999999999999998,
+            "threshold": 0.20621022582054138
+        }
+    },
+    "DISTORTEDltstdbs30791AS": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.312736839056015
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.312736839056015
+        }
+    },
+    "DISTORTEDresperation1": {
+        "best f1 under pa": {
+            "f1": 0.8161616161616156,
+            "precision": 0.689419795221843,
+            "recall": 1.0,
+            "threshold": 0.09026207029819489
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.08080808080808073,
+            "precision": 0.042105263157894736,
+            "recall": 0.9999999999999998,
+            "threshold": 0.09026207029819489
+        }
+    },
+    "WalkingAceleration5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 3.8184690475463867
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 3.8184690475463867
+        }
+    },
+    "tilt12755mtable": {
+        "best f1 under pa": {
+            "f1": 0.8579088471849861,
+            "precision": 0.7511737089201878,
+            "recall": 1.0,
+            "threshold": 0.0001195105432998389
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.08620689655172405,
+            "precision": 0.04504504504504504,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0001195105432998389
+        }
+    },
+    "s20101mML2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.10936344414949417
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.10936344414949417
+        }
+    },
+    "DISTORTEDWalkingAceleration5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 3.7867720127105713
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 3.7867720127105713
+        }
+    },
+    "DISTORTEDInternalBleeding9": {
+        "best f1 under pa": {
+            "f1": 0.675191815856777,
+            "precision": 0.5096525096525096,
+            "recall": 1.0,
+            "threshold": 0.028185274451971054
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.05925925925925919,
+            "precision": 0.030534351145038167,
+            "recall": 0.9999999999999998,
+            "threshold": 0.028185274451971054
+        }
+    },
+    "tiltAPB4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.259712219238281
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 7.259712219238281
+        }
+    },
+    "mit14157longtermecg": {
+        "best f1 under pa": {
+            "f1": 0.8932038834951451,
+            "precision": 0.8070175438596491,
+            "recall": 1.0,
+            "threshold": 0.05384725704789162
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.12698412698412684,
+            "precision": 0.06779661016949153,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05384725704789162
+        }
+    },
+    "NOISEBIDMC1": {
+        "best f1 under pa": {
+            "f1": 0.9708737864077664,
+            "precision": 0.9433962264150944,
+            "recall": 1.0,
+            "threshold": 0.1561926156282425
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.39999999999999963,
+            "precision": 0.25,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1561926156282425
+        }
+    },
+    "DISTORTEDresperation3": {
+        "best f1 under pa": {
+            "f1": 0.03189493433395869,
+            "precision": 0.016205910390848427,
+            "recall": 1.0,
+            "threshold": 0.06592001765966415
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0019342359767891661,
+            "precision": 0.000968054211035818,
+            "recall": 0.9999999999999997,
+            "threshold": 0.06592001765966415
+        }
+    },
+    "GP711MarkerLFM5z4": {
+        "best f1 under pa": {
+            "f1": 0.9970326409495543,
+            "precision": 0.9940828402366864,
+            "recall": 1.0,
+            "threshold": 0.18796342611312866
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.18796342611312866
+        }
+    },
+    "tiltAPB3": {
+        "best f1 under pa": {
+            "f1": 0.2822580645161288,
+            "precision": 0.1643192488262911,
+            "recall": 1.0,
+            "threshold": 0.0034156201872974634
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.004659832246039138,
+            "precision": 0.002335357309668379,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0034156201872974634
+        }
+    },
+    "mit14134longtermecg": {
+        "best f1 under pa": {
+            "f1": 0.7741935483870962,
+            "precision": 0.631578947368421,
+            "recall": 1.0,
+            "threshold": 0.04320691525936127
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.146341463414634,
+            "precision": 0.07894736842105263,
+            "recall": 0.9999999999999997,
+            "threshold": 0.04320691525936127
+        }
+    },
+    "1sddb40": {
+        "best f1 under pa": {
+            "f1": 0.8096676737160116,
+            "precision": 0.6802030456852792,
+            "recall": 1.0,
+            "threshold": 0.0006430610083043575
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.030769230769230736,
+            "precision": 0.015625,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0006430610083043575
+        }
+    },
+    "qtdbSel100MLII": {
+        "best f1 under pa": {
+            "f1": 0.9771986970684033,
+            "precision": 0.9554140127388535,
+            "recall": 1.0,
+            "threshold": 0.06865335255861282
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.32258064516129004,
+            "precision": 0.19230769230769232,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06865335255861282
+        }
+    },
+    "DISTORTEDGP711MarkerLFM5z4": {
+        "best f1 under pa": {
+            "f1": 0.9655172413793098,
+            "precision": 0.9333333333333333,
+            "recall": 1.0,
+            "threshold": 0.06885641813278198
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.39999999999999963,
+            "precision": 0.25,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06885641813278198
+        }
+    },
+    "resperation10": {
+        "best f1 under pa": {
+            "f1": 0.9975669099756685,
+            "precision": 0.9951456310679612,
+            "recall": 1.0,
+            "threshold": 0.10675156861543655
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.49999999999999994,
+            "recall": 0.9999999999999999,
+            "threshold": 0.10675156861543655
+        }
+    },
+    "DISTORTEDgaitHunt3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.4864009618759155
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999999,
+            "recall": 0.9999999999999999,
+            "threshold": 0.4864009618759155
+        }
+    },
+    "CIMIS44AirTemperature3": {
+        "best f1 under pa": {
+            "f1": 0.9736842105263153,
+            "precision": 0.9487179487179487,
+            "recall": 1.0,
+            "threshold": 0.0975203588604927
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.5999999999999993,
+            "precision": 0.4285714285714285,
+            "recall": 0.9999999999999997,
+            "threshold": 0.0975203588604927
+        }
+    },
+    "DISTORTEDGP711MarkerLFM5z1": {
+        "best f1 under pa": {
+            "f1": 0.8703703703703698,
+            "precision": 0.7704918032786885,
+            "recall": 1.0,
+            "threshold": 0.05618812143802643
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.222222222222222,
+            "precision": 0.125,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05618812143802643
+        }
+    },
+    "InternalBleeding14": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 6.1153035163879395
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 6.1153035163879395
+        }
+    },
+    "DISTORTEDresperation9": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 10.618048667907715
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 10.618048667907715
+        }
+    },
+    "CIMIS44AirTemperature6": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.4915175437927246
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.4915175437927246
+        }
+    },
+    "TkeepForthMARS": {
+        "best f1 under pa": {
+            "f1": 0.9932432432432426,
+            "precision": 0.9865771812080537,
+            "recall": 1.0,
+            "threshold": 0.2574513554573059
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.6666666666666665,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2574513554573059
+        }
+    },
+    "DISTORTEDltstdbs30791AI": {
+        "best f1 under pa": {
+            "f1": 0.968992248062015,
+            "precision": 0.9398496240601504,
+            "recall": 1.0,
+            "threshold": 0.06686976552009583
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.3846153846153842,
+            "precision": 0.23809523809523808,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06686976552009583
+        }
+    },
+    "DISTORTEDCIMIS44AirTemperature6": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.5022175312042236
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.5022175312042236
+        }
+    },
+    "sel840mECG2": {
+        "best f1 under pa": {
+            "f1": 0.9790209790209785,
+            "precision": 0.958904109589041,
+            "recall": 1.0,
+            "threshold": 0.039567843079566956
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.35714285714285676,
+            "precision": 0.21739130434782608,
+            "recall": 0.9999999999999998,
+            "threshold": 0.039567843079566956
+        }
+    },
+    "NOISEinsectEPG3": {
+        "best f1 under pa": {
+            "f1": 0.7142857142857137,
+            "precision": 0.5555555555555556,
+            "recall": 1.0,
+            "threshold": 0.035816460847854614
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0909090909090908,
+            "precision": 0.047619047619047616,
+            "recall": 0.9999999999999998,
+            "threshold": 0.035816460847854614
+        }
+    },
+    "NOISEECG4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2924087941646576
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2924087941646576
+        }
+    },
+    "InternalBleeding10": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 2.174971342086792
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 2.174971342086792
+        }
+    },
+    "DISTORTEDsel840mECG1": {
+        "best f1 under pa": {
+            "f1": 0.9929078014184392,
+            "precision": 0.9859154929577465,
+            "recall": 1.0,
+            "threshold": 0.5640780925750732
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6249999999999994,
+            "precision": 0.4545454545454545,
+            "recall": 0.9999999999999998,
+            "threshold": 0.5640780925750732
+        }
+    },
+    "TkeepSecondMARS": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 2.2202584743499756
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 2.2202584743499756
+        }
+    },
+    "DISTORTEDBIDMC1": {
+        "best f1 under pa": {
+            "f1": 0.988142292490118,
+            "precision": 0.9765625,
+            "recall": 1.0,
+            "threshold": 0.050191156566143036
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6249999999999994,
+            "precision": 0.4545454545454545,
+            "recall": 0.9999999999999998,
+            "threshold": 0.050191156566143036
+        }
+    },
+    "DISTORTEDPowerDemand2": {
+        "best f1 under pa": {
+            "f1": 0.9927360774818397,
+            "precision": 0.9855769230769231,
+            "recall": 1.0,
+            "threshold": 0.03908354416489601
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6249999999999994,
+            "precision": 0.4545454545454545,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03908354416489601
+        }
+    },
+    "CIMIS44AirTemperature2": {
+        "best f1 under pa": {
+            "f1": 0.718446601941747,
+            "precision": 0.5606060606060606,
+            "recall": 1.0,
+            "threshold": 0.02449498511850834
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0937499999999999,
+            "precision": 0.04918032786885246,
+            "recall": 0.9999999999999997,
+            "threshold": 0.02449498511850834
+        }
+    },
+    "GP711MarkerLFM5z2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.028928080573678017
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.028928080573678017
+        }
+    },
+    "TkeepFirstMARS": {
+        "best f1 under pa": {
+            "f1": 0.7428571428571424,
+            "precision": 0.5909090909090909,
+            "recall": 1.0,
+            "threshold": 0.11350160837173462
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.1176470588235293,
+            "precision": 0.0625,
+            "recall": 0.9999999999999997,
+            "threshold": 0.11350160837173462
+        }
+    },
+    "DISTORTEDPowerDemand4": {
+        "best f1 under pa": {
+            "f1": 0.9918699186991864,
+            "precision": 0.9838709677419355,
+            "recall": 1.0,
+            "threshold": 0.05132673308253288
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7999999999999994,
+            "precision": 0.6666666666666665,
+            "recall": 0.9999999999999998,
+            "threshold": 0.05132673308253288
+        }
+    },
+    "GP711MarkerLFM5z1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.0058195884339511395
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.0058195884339511395
+        }
+    },
+    "apneaecg": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3731096684932709
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3731096684932709
+        }
+    },
+    "DISTORTEDCIMIS44AirTemperature4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.6828666925430298
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.6828666925430298
+        }
+    },
+    "qtdbSel1005V": {
+        "best f1 under pa": {
+            "f1": 0.953389830508474,
+            "precision": 0.9109311740890689,
+            "recall": 1.0,
+            "threshold": 0.1026194766163826
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.18518518518518498,
+            "precision": 0.10204081632653061,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1026194766163826
+        }
+    },
+    "WalkingAceleration1": {
+        "best f1 under pa": {
+            "f1": 0.9689655172413788,
+            "precision": 0.939799331103679,
+            "recall": 1.0,
+            "threshold": 0.1241728663444519
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.35714285714285676,
+            "precision": 0.21739130434782608,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1241728663444519
+        }
+    },
+    "DISTORTEDtiltAPB4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 6.7722554206848145
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 6.7722554206848145
+        }
+    },
+    "MesoplodonDensirostris": {
+        "best f1 under pa": {
+            "f1": 0.9905660377358485,
+            "precision": 0.9813084112149533,
+            "recall": 1.0,
+            "threshold": 0.29690125584602356
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.6666666666666661,
+            "precision": 0.4999999999999999,
+            "recall": 0.9999999999999998,
+            "threshold": 0.29690125584602356
+        }
+    },
+    "DISTORTEDresperation11": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 8.489923477172852
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 8.489923477172852
+        }
+    },
+    "DISTORTEDInternalBleeding4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.45022347569465637
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.45022347569465637
+        }
+    },
+    "DISTORTEDltstdbs30791ES": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08027999103069305
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08027999103069305
+        }
+    },
+    "gait1": {
+        "best f1 under pa": {
+            "f1": 0.8793969849246226,
+            "precision": 0.7847533632286996,
+            "recall": 1.0,
+            "threshold": 0.03007396310567856
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.09433962264150933,
+            "precision": 0.04950495049504951,
+            "recall": 0.9999999999999998,
+            "threshold": 0.03007396310567856
+        }
+    },
+    "DISTORTEDInternalBleeding17": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 11.899807929992676
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 11.899807929992676
+        }
+    },
+    "2sddb40": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.06342638283967972
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06342638283967972
+        }
+    },
+    "NOISEapneaecg4": {
+        "best f1 under pa": {
+            "f1": 0.19685039370078722,
+            "precision": 0.1091703056768559,
+            "recall": 1.0,
+            "threshold": 0.010308646596968174
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.006493506493506486,
+            "precision": 0.003257328990228013,
+            "recall": 0.9999999999999998,
+            "threshold": 0.010308646596968174
+        }
+    },
+    "NOISEInternalBleeding6": {
+        "best f1 under pa": {
+            "f1": 0.9468822170900687,
+            "precision": 0.8991228070175439,
+            "recall": 1.0,
+            "threshold": 0.13364268839359283
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.258064516129032,
+            "precision": 0.14814814814814814,
+            "recall": 0.9999999999999998,
+            "threshold": 0.13364268839359283
+        }
+    },
+    "InternalBleeding20": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.08848115056753159
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08848115056753159
+        }
+    },
+    "DISTORTEDCIMIS44AirTemperature2": {
+        "best f1 under pa": {
+            "f1": 0.6297872340425527,
+            "precision": 0.45962732919254656,
+            "recall": 1.0,
+            "threshold": 0.018514562398195267
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.064516129032258,
+            "precision": 0.03333333333333333,
+            "recall": 0.9999999999999997,
+            "threshold": 0.018514562398195267
+        }
+    },
+    "CHARISfive": {
+        "best f1 under pa": {
+            "f1": 0.9958506224066385,
+            "precision": 0.9917355371900827,
+            "recall": 1.0,
+            "threshold": 0.8596367835998535
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8888888888888881,
+            "precision": 0.7999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.8596367835998535
+        }
+    },
+    "NOISELab2Cmac011215EPG1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 1.3523050546646118
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 1.3523050546646118
+        }
+    },
+    "InternalBleeding16": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 7.480278968811035
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 7.480278968811035
+        }
+    },
+    "DISTORTEDqtdbSel1005V": {
+        "best f1 under pa": {
+            "f1": 0.9493670886075943,
+            "precision": 0.9036144578313253,
+            "recall": 1.0,
+            "threshold": 0.1325606107711792
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.1724137931034481,
+            "precision": 0.09433962264150944,
+            "recall": 0.9999999999999998,
+            "threshold": 0.1325606107711792
+        }
+    },
+    "DISTORTEDLab2Cmac011215EPG5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22534258663654327
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.22534258663654327
+        }
+    },
+    "NOISEgaitHunt2": {
+        "best f1 under pa": {
+            "f1": 0.999286224125624,
+            "precision": 0.9985734664764622,
+            "recall": 1.0,
+            "threshold": 0.35759237408638
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9090909090909084,
+            "precision": 0.8333333333333333,
+            "recall": 0.9999999999999998,
+            "threshold": 0.35759237408638
+        }
+    },
+    "ECG2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.41568195819854736
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.41568195819854736
+        }
+    },
+    "DISTORTEDInternalBleeding5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.17716991901397705
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.17716991901397705
+        }
+    },
+    "TkeepFifthMARS": {
+        "best f1 under pa": {
+            "f1": 0.6447368421052627,
+            "precision": 0.47572815533980584,
+            "recall": 1.0,
+            "threshold": 0.032296519726514816
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.04705882352941171,
+            "precision": 0.024096385542168676,
+            "recall": 0.9999999999999998,
+            "threshold": 0.032296519726514816
+        }
+    },
+    "DISTORTEDsddb49": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.051187001168727875
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.051187001168727875
+        }
+    },
+    "ltstdbs30791AS": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3361339867115021
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3361339867115021
+        }
+    },
+    "tilt12754table": {
+        "best f1 under pa": {
+            "f1": 0.13513513513513498,
+            "precision": 0.07246376811594203,
+            "recall": 1.0,
+            "threshold": 4.6552559069823474e-05
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.002513826043237805,
+            "precision": 0.0012584948401711553,
+            "recall": 0.9999999999999998,
+            "threshold": 4.6552559069823474e-05
+        }
+    },
+    "DISTORTEDgaitHunt1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.22902463376522064
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.22902463376522064
+        }
+    },
+    "DISTORTEDqtdbSel100MLII": {
+        "best f1 under pa": {
+            "f1": 0.9708737864077664,
+            "precision": 0.9433962264150944,
+            "recall": 1.0,
+            "threshold": 0.06059200316667557
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.27027027027027,
+            "precision": 0.15625,
+            "recall": 0.9999999999999998,
+            "threshold": 0.06059200316667557
+        }
+    },
+    "DISTORTEDGP711MarkerLFM5z5": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 2.1422457695007324
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 2.1422457695007324
+        }
+    },
+    "insectEPG5": {
+        "best f1 under pa": {
+            "f1": 0.9902912621359217,
+            "precision": 0.9807692307692307,
+            "recall": 1.0,
+            "threshold": 0.17434534430503845
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.8571428571428564,
+            "precision": 0.7499999999999999,
+            "recall": 0.9999999999999997,
+            "threshold": 0.17434534430503845
+        }
+    },
+    "gaitHunt1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.3431476056575775
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.3431476056575775
+        }
+    },
+    "Lab2Cmac011215EPG4": {
+        "best f1 under pa": {
+            "f1": 0.9424083769633503,
+            "precision": 0.8910891089108911,
+            "recall": 1.0,
+            "threshold": 0.08505813777446747
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.2666666666666664,
+            "precision": 0.15384615384615385,
+            "recall": 0.9999999999999998,
+            "threshold": 0.08505813777446747
+        }
+    },
+    "DISTORTEDGP711MarkerLFM5z3": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.24470336735248566
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.24470336735248566
+        }
+    },
+    "InternalBleeding4": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.21478071808815002
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.21478071808815002
+        }
+    },
+    "DISTORTEDTkeepForthMARS": {
+        "best f1 under pa": {
+            "f1": 0.9898989898989894,
+            "precision": 0.98,
+            "recall": 1.0,
+            "threshold": 0.24211914837360382
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.7272727272727267,
+            "precision": 0.5714285714285714,
+            "recall": 0.9999999999999998,
+            "threshold": 0.24211914837360382
+        }
+    },
+    "apneaecg2": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.2553563416004181
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999993,
+            "precision": 0.9999999999999998,
+            "recall": 0.9999999999999998,
+            "threshold": 0.2553563416004181
+        }
+    },
+    "InternalBleeding8": {
+        "best f1 under pa": {
+            "f1": 0.7989949748743713,
+            "precision": 0.6652719665271967,
+            "recall": 1.0,
+            "threshold": 0.006278769113123417
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.0909090909090908,
+            "precision": 0.047619047619047616,
+            "recall": 0.9999999999999998,
+            "threshold": 0.006278769113123417
+        }
+    },
+    "CIMIS44AirTemperature1": {
+        "best f1 under pa": {
+            "f1": 0.9999999999999996,
+            "precision": 1.0,
+            "recall": 1.0,
+            "threshold": 0.5441893339157104
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.9999999999999991,
+            "precision": 0.9999999999999997,
+            "recall": 0.9999999999999997,
+            "threshold": 0.5441893339157104
+        }
+    },
+    "DISTORTEDinsectEPG2": {
+        "best f1 under pa": {
+            "f1": 0.7653061224489791,
+            "precision": 0.6198347107438017,
+            "recall": 1.0,
+            "threshold": 0.05784548446536064
+        },
+        "event-based f1 under pa with mode log": {
+            "f1": 0.11538461538461527,
+            "precision": 0.061224489795918366,
+            "recall": 0.9999999999999997,
+            "threshold": 0.05784548446536064
+        }
+    }
+}
